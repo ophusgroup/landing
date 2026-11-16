@@ -1,5 +1,24 @@
 [
   {
+    "title": "5DSTEM of Liquid-Phase Nanocrystal Growth Bridges Ensemble Kinetics and Nanoscale Dynamics",
+    "url": "https://doi.org/10.1021/acsnano.6c18952",
+    "year": 2026,
+    "tags": [
+      "4DSTEM",
+      "Liquid Cell",
+      "In Situ",
+      "Nanoparticles",
+      "Crystallography"
+    ],
+    "authors": [
+      "Serin Lee",
+      "Colin Ophus",
+      "Jennifer A. Dionne"
+    ],
+    "journal": "ACS Nano",
+    "image": "images/papers/5dstem-of-liquid-phase-nanocrystal-growth-bridges.jpg"
+  },
+  {
     "title": "Bend contour electron tomography (BCET): Quantitative strain and topography mapping",
     "url": "https://doi.org/10.1103/pmcz-g3l8",
     "year": 2026,
@@ -745,6 +764,24 @@
     "image": "images/papers/titanium-alpha.jpg"
   },
   {
+    "title": "Electronic-State Tomography via DFT-Informed Electron-Phase Imaging",
+    "url": "https://doi.org/10.1364/CLEO_FS.2026.FW2F.2",
+    "year": 2026,
+    "tags": [
+      "Tomography",
+      "Phase Contrast",
+      "Simulation",
+      "Spectroscopy"
+    ],
+    "authors": [
+      "Rotem Elimelech",
+      "Colin Ophus",
+      "Ido Kaminer"
+    ],
+    "journal": "CLEO 2026: Fundamental Science",
+    "image": "images/papers/electronic-state-tomography-via-dft-informed-ele.jpg"
+  },
+  {
     "title": "Evaluating the Transfer of Information in Phase Retrieval STEM Techniques",
     "url": "https://doi.org/10.69761/ehch7395",
     "year": 2025,
@@ -782,6 +819,26 @@
     ],
     "journal": "Elemental Microscopy",
     "image": "images/papers/a-practical-guide-to-scanning-and-transmission-e.jpg"
+  },
+  {
+    "title": "A Gaussian Parameterization for Direct Atomic Structure Identification in Electron Tomography",
+    "url": "https://doi.org/10.1109/iccp64821.2025.11143828",
+    "year": 2025,
+    "tags": [
+      "Tomography",
+      "Machine Learning",
+      "Image Processing",
+      "Nanoparticles"
+    ],
+    "authors": [
+      "Nalini M. Singh",
+      "Tiffany Chien",
+      "Arthur R.C. McCray",
+      "Colin Ophus",
+      "Laura Waller"
+    ],
+    "journal": "2025 IEEE International Conference on Computational Photography (ICCP)",
+    "image": "images/papers/gaussian-parameterization-direct-atomic-structur.jpg"
   },
   {
     "title": "Quantitative structure determination from experimental four-dimensional scanning transmission electron microscopy via the scattering matrix",

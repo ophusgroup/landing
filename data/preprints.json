@@ -1,5 +1,31 @@
 [
   {
+    "title": "Universal Drift Correction for Multidimensional Scanning Microscopy",
+    "url": "https://arxiv.org/abs/2609.30866",
+    "year": 2026,
+    "tags": [
+      "Image Processing",
+      "Software",
+      "4DSTEM",
+      "Spectroscopy"
+    ],
+    "authors": [],
+    "journal": "arXiv"
+  },
+  {
+    "title": "Real-space overlap is not enough: ambiguity in nanobeam iterative ptychography",
+    "url": "https://arxiv.org/abs/2608.30359",
+    "year": 2026,
+    "tags": [
+      "Ptychography",
+      "4DSTEM",
+      "Phase Contrast",
+      "Simulation"
+    ],
+    "authors": [],
+    "journal": "arXiv"
+  },
+  {
     "title": "Crystallographic Challenges in Microscopy of Multidomain Spinel Materials",
     "url": "https://arxiv.org/abs/2604.17561",
     "year": 2026,
