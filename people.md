@@ -292,7 +292,9 @@ description: Current members and alumni of the Colin Ophus Lab at Stanford Unive
   "name": "IJun Ro",
   "image": "https://raw.githubusercontent.com/ophusgroup/landing/main/images/people/RoIJun.jpg",
   "pronouns": "he/him",
-  "links": [],
+  "links": [
+    {"label": "Email", "url": "mailto:kmko1012@stanford.edu"}
+  ],
   "bio": "IJun Ro is a PhD student in Materials Science and Engineering at Stanford University. He earned his BS and MS in Materials Science and Engineering from Korea University, where he investigated the microstructure-property relationships of metallic materials using advanced characterization techniques, including atom probe tomography and electron microscopy. His previous research focused on understanding the deformation and degradation mechanisms of metallic materials, as well as developing sustainable materials processing methods. He is currently interested in combining experimental and computational approaches in 4D-STEM to achieve more accurate three-dimensional characterization of materials’ structure and chemistry at the atomic scale."
 }
 :::
