@@ -1,5 +1,53 @@
 [
   {
+    "title": "Microstructure-Engineered High-Energy Cathode Materials from Earth-Abundant Metals",
+    "url": "https://arxiv.org/abs/2612.05451",
+    "year": 2026,
+    "tags": [
+      "Batteries",
+      "Crystallography",
+      "4DSTEM"
+    ],
+    "authors": [],
+    "journal": "arXiv"
+  },
+  {
+    "title": "A common control and data layer for automated electron microscopy",
+    "url": "https://arxiv.org/abs/2611.36623",
+    "year": 2026,
+    "tags": [
+      "Software",
+      "Instrumentation"
+    ],
+    "authors": [],
+    "journal": "arXiv"
+  },
+  {
+    "title": "Gaussian Splatoms: Direct Atomic Structure Identification in Electron Tomography",
+    "url": "https://arxiv.org/abs/2611.23444",
+    "year": 2026,
+    "tags": [
+      "Tomography",
+      "Machine Learning",
+      "Image Processing"
+    ],
+    "authors": [],
+    "journal": "arXiv"
+  },
+  {
+    "title": "quantEM: Quantitative Electron Microscopy Analysis from Differentiable Physics to Neural Priors",
+    "url": "https://arxiv.org/abs/2611.21903",
+    "year": 2026,
+    "tags": [
+      "Software",
+      "Machine Learning",
+      "Ptychography",
+      "Tomography"
+    ],
+    "authors": [],
+    "journal": "arXiv"
+  },
+  {
     "title": "Universal Drift Correction for Multidimensional Scanning Microscopy",
     "url": "https://arxiv.org/abs/2609.30866",
     "year": 2026,
@@ -21,6 +69,40 @@
       "4DSTEM",
       "Phase Contrast",
       "Simulation"
+    ],
+    "authors": [],
+    "journal": "arXiv"
+  },
+  {
+    "title": "Probing three-dimensional structures of complex colloidal quantum dots at the single-atomic level",
+    "url": "https://arxiv.org/abs/2608.14962",
+    "year": 2026,
+    "tags": [
+      "Tomography",
+      "Nanoparticles"
+    ],
+    "authors": [],
+    "journal": "arXiv"
+  },
+  {
+    "title": "Mapping Order in Semicrystalline Polymers using Machine Learning of Nanobeam Electron Diffraction",
+    "url": "https://arxiv.org/abs/2607.16570",
+    "year": 2026,
+    "tags": [
+      "4DSTEM",
+      "Polymers",
+      "Machine Learning"
+    ],
+    "authors": [],
+    "journal": "arXiv"
+  },
+  {
+    "title": "Hydration-controlled twist forms a moiré glass in charge-frustrated layered silicates",
+    "url": "https://arxiv.org/abs/2606.18477",
+    "year": 2026,
+    "tags": [
+      "2D Materials",
+      "Crystallography"
     ],
     "authors": [],
     "journal": "arXiv"

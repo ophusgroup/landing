@@ -1,6 +1,9 @@
 ---
 title: Curriculum Vitae
 description: Curriculum vitae of Colin Ophus, Associate Professor of Materials Science and Engineering at Stanford University.
+downloads:
+  - file: ./files/Colin_Ophus_CV.pdf
+    title: CV (PDF)
 ---
 
 :::{anywidget} ./widgets/section-nav.js
@@ -10,6 +13,8 @@ description: Curriculum vitae of Colin Ophus, Associate Professor of Materials S
 :::{anywidget} ./widgets/cv-style.js
 {}
 :::
+
+**[Download PDF](./files/Colin_Ophus_CV.pdf)**
 
 **Colin Ophus**  
 Associate Professor, Materials Science and Engineering, Stanford University  
@@ -40,12 +45,23 @@ TEM/STEM; 4D-STEM; electron ptychography; atomic electron tomography (AET); stra
 
 ## Current Research Support
 
-Stanford University; US Department of Energy, [Basic Energy Sciences](https://www.energy.gov/science/bes/basic-energy-sciences), including the [SLAC ESTEEM](https://esteem.slac.stanford.edu/) Energy Frontier Research Center; [SLAC-Stanford Battery Center](https://batterycenter.slac.stanford.edu/); Samsung Electronics Corporation; Toyota Research Institute (two projects).
+Stanford University; US Department of Energy, [Basic Energy Sciences](https://www.energy.gov/science/bes/basic-energy-sciences), including the [SLAC ESTEEM](https://esteem.slac.stanford.edu/) Energy Frontier Research Center; [SLAC-Stanford Battery Center](https://batterycenter.slac.stanford.edu/); SLAC [SIMES](https://simes.stanford.edu/); SLAC Laboratory Directed Research and Development; DARPA; Stanford Doerr School of Sustainability Accelerator; Samsung Electronics Corporation; Toyota Research Institute (two projects).
 
 ## Grants and Awards
 
+- **2026** · Recipient of Samsung Semiconductor Research Award.
+- **2026–2029** · Lead PI with Pete Dahlberg, SLAC LDRD, “Cryogenic 4D-STEM and EDS tomography for 3D biological imaging” (\$482 000).
+- **2026–2027** · co-PI with Kate Reidy, DARPA MXO SparkUp award, “Atomic-Scale Programming of Interfaces for Resilient Electronics (ASPIRE)” (\$500 000, year 1).
+- **2026–2028** · Stanford PI, UCLA-led [Toyota Research Institute](https://www.tri.global/) grant, “An Atlas of Mechanochemistry for Amorphous Energy Storage Materials” (\$580 000 to Stanford).
+- **2026–present** · PI with Kate Reidy, [Toyota Research Institute](https://www.tri.global/) grant, “Deep Material Priors to Fuse Experiment, Simulation and Knowledge” (\$405 000/year).
+- **2026** · Lead PI, Stanford C-ShaRP equipment award for a precession 4D-STEM system (\$604 499).
+- **2026–2028** · Faculty sponsor for Levi Palmer's Beckman Postdoc Fellowship (\$224 000).
 - **2025** · Named a Terman Faculty Fellow in the School of Engineering, Stanford University.
 - **2025** · Lead PI for a Curriculum Transformation Project grant for Undergraduate Materials Science and Engineering at Stanford University (\$350 000).
+- **2025–2027** · Lead PI, [SLAC-Stanford Battery Center](https://batterycenter.slac.stanford.edu/) grant, “Atomic Insights into Battery Materials via Advanced STEM” (\$300 000).
+- **2025–2027** · co-PI with Robert Sinclair, Doerr School Sustainability Accelerator, “NiTi Alloys for Energy-Efficient Elastocaloric Cooling” (\$300 000).
+- **2025–2027** · PI, Samsung Electronics grant, “Implementation of automated 4D-STEM analysis” (\$80 000/year).
+- **2025–present** · co-PI, DOE BES SLAC [SIMES](https://simes.stanford.edu/) cryo-EM program (\$300 000/year).
 - **2024** · co-PI on DOE MSRC grant, “Microelectronics Energy Efficiency Research Center for Advanced Technologies (MEERCAT),” (\$12 000 000)
 - **2023** · [py4DSTEM](https://github.com/py4dstem/py4DSTEM) was awarded an [R&D 100 Award](https://www.rdworldonline.com/2023-rd-100-award-winners/). I am both one of the core developers, and the project lead of this open source toolkit for 4D-STEM analysis.
 - **2023–2026** · Thrust Leader PI for Electron Distillery 2.0: Massive Electron Microscopy Data to Useful Information with AI/ML, funded by the US Dept. of Energy (\$4 250 000).
@@ -76,7 +92,7 @@ Stanford University; US Department of Energy, [Basic Energy Sciences](https://ww
 - **272.** HG Bell, C Xu, A McCray, M Han, Y Zhuang, HY Hwang, **C Ophus**, and A Zong, [Bend contour electron tomography (BCET): Quantitative strain and topography mapping](https://hdl.handle.net/10.1103%2Fpmcz-g3l8), *Physical Review Materials 10*, L110801 (2026).
 - **271.** VV Radmilović, **C Ophus**, P Ercius, and VR Radmilović, [Correlative 3D Electron Tomography and Nanobeam 4D-STEM Mapping of Orientation and Strain in Welded Silver Nanowires](https://hdl.handle.net/10.1002%2Fsmll.76393), *Small*, e76393 (2026).
 - **270.** A Koishi, C Weeraratna, M Ahmed, C Zhu, W Dong, KC Bustillo, **C Ophus**, P Zarzycki, LN Lammers, and ML Whittaker, [Bicarbonate Liquid Condensate Controls Manganese Partitioning in Calcite](https://hdl.handle.net/10.1021%2Facs.inorgchem.6c02302), *Inorganic Chemistry 65*, 24116 (2026).
-- **269.** SK Catalina, K Frohna, WL Thompson, KJ Harmon, D Yoon, J Wang, **C Ophus**, DN Congreve, and WC Chueh, [Visualizing degradation in anode-free high-capacity aqueous tin metal batteries across cell lifetime](https://hdl.handle.net/10.1039%2Fd6ee04917f), *Energy & Environmental Science* (2026).
+- **269.** SK Catalina, K Frohna, WL Thompson, KJ Harmon, D Yoon, J Wang, **C Ophus**, DN Congreve, and WC Chueh, [Visualizing degradation in anode-free high-capacity aqueous tin metal batteries across cell lifetime](https://hdl.handle.net/10.1039%2Fd6ee04917f), *Energy & Environmental Science 19*, 7746 (2026).
 - **268.** AS McKeown-Green, P Moradifar, Z Zhang, C Lim, A Barnum, L Yuan, R Sinclair, F Abild-Pedersen, **C Ophus**, and JA Dionne, [In Situ Gas-Cell Electron Microscopy Reveals Pressure-Selected Restructuring Pathways in AuRu Ammonia Catalysts](https://hdl.handle.net/10.1021%2Fjacs.6c08457), *Journal of the American Chemical Society 148*, 39609 (2026).
 - **267.** N Scherz, S Anand, **C Ophus**, T Holstun, M Scott, TP Mishra, and G Ceder, [Crystallographic challenges in microscopy of multi-domain spinel materials](https://hdl.handle.net/10.1039%2Fd6ta05906f), *Journal of Materials Chemistry A 14*, 36711 (2026).
 - **266.** M Palos, L Spillane, G Topore, Y Li, D Pesquera, **C Ophus**, SM Ribet, and MS Conroy, [Programable Beam Control for Electron Energy-Loss Spectroscopy and Ptychography](https://hdl.handle.net/10.1093%2Fmam/ozag080), *Microscopy and Microanalysis 32*, ozag080 (2026).

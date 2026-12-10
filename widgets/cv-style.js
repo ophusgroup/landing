@@ -43,6 +43,32 @@ const CSS = `
     font-variant-numeric: tabular-nums;
   }
 
+  /* The "Download PDF" button at the top: a filled pill holding a link. */
+  ${PAGE} p:not(li p):has(> strong:only-child > a:only-child) {
+    margin: -0.4em 0 1.2em;
+  }
+  ${PAGE} p:not(li p) > strong:only-child:has(> a:only-child) {
+    padding: 0;
+    background: transparent;
+    font-size: 0.85em;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+  ${PAGE} p:not(li p) > strong:only-child > a:only-child {
+    display: inline-block;
+    padding: 0.35em 1.1em;
+    border-radius: 999px;
+    background: var(--cv-accent);
+    text-decoration: none !important;
+    transition: filter 0.15s;
+  }
+  ${PAGE} p:not(li p) > strong:only-child > a:only-child,
+  ${PAGE} p:not(li p) > strong:only-child > a:only-child * {
+    color: var(--cv-pill-fg) !important;
+  }
+  ${PAGE} p:not(li p) > strong:only-child > a:only-child:hover { filter: brightness(1.12); }
+  ${PAGE} p:not(li p) > strong:only-child > a:only-child svg { display: none !important; }
+
   /* No bullets in any section. */
   ${PAGE} ul { list-style: none; padding-left: 0; }
   ${PAGE} ul ul { padding-left: 1.4em; margin-top: 0.2em; }

@@ -200,8 +200,19 @@ def by_year(items, year_of):
     return sorted(groups.items(), key=lambda kv: -int(kv[0]) if kv[0].isdigit() else 0)
 
 
-def main():
-    tex_path = sys.argv[1] if len(sys.argv) > 1 else DEFAULT_TEX
+def pub_year(it):
+    tail = it[1].rsplit("](", 1)[-1].split(")", 1)[-1]  # text after the title link
+    ys = re.findall(r"\b((?:19|20)\d\d)\b", tail)
+    return ys[-1] if ys else "Other"
+
+
+def talk_year(it):
+    m = re.match(r"(\d{4})", it[1])
+    return m.group(1) if m else "Other"
+
+
+def load(tex_path=DEFAULT_TEX):
+    """Parse the LaTeX CV into markdown-formatted pieces (shared by the web and PDF builds)."""
     tex = strip_comments(open(tex_path, encoding="utf-8").read())
 
     interests = tex_to_md(" ".join(" ".join(r) for r in table_rows(section(tex, "Research Interests"))))
@@ -217,20 +228,22 @@ def main():
     talk_sec = section(tex, "Selected Conference Presentations")
     talks = numbered(table_rows(talk_sec), int(re.search(r"\\setcounter\{pubno\}\{(\d+)\}", talk_sec).group(1)))
 
-    def pub_year(it):
-        tail = it[1].rsplit("](", 1)[-1].split(")", 1)[-1]  # text after the title link
-        ys = re.findall(r"\b((?:19|20)\d\d)\b", tail)
-        return ys[-1] if ys else "Other"
+    return dict(interests=interests, experience=experience, education=education, support=support,
+                grants=grants, academic=academic, pubs=pubs, chapters=chapters, talks=talks)
 
-    def talk_year(it):
-        m = re.match(r"(\d{4})", it[1])
-        return m.group(1) if m else "Other"
+
+def main():
+    d = load(sys.argv[1] if len(sys.argv) > 1 else DEFAULT_TEX)
+    interests, experience, education, support = d["interests"], d["experience"], d["education"], d["support"]
+    grants, academic, pubs, chapters, talks = d["grants"], d["academic"], d["pubs"], d["chapters"], d["talks"]
 
     md = []
     md.append("---\ntitle: Curriculum Vitae\ndescription: Curriculum vitae of Colin Ophus, "
-              "Associate Professor of Materials Science and Engineering at Stanford University.\n---\n")
+              "Associate Professor of Materials Science and Engineering at Stanford University.\n"
+              "downloads:\n  - file: ./files/Colin_Ophus_CV.pdf\n    title: CV (PDF)\n---\n")
     md.append(":::{anywidget} ./widgets/section-nav.js\n{}\n:::\n")
     md.append(":::{anywidget} ./widgets/cv-style.js\n{}\n:::\n")
+    md.append("**[Download PDF](./files/Colin_Ophus_CV.pdf)**\n")
     md.append("**Colin Ophus**  \nAssociate Professor, Materials Science and Engineering, Stanford University  \n"
               "[cophus@stanford.edu](mailto:cophus@stanford.edu) · "
               "[Google Scholar](https://scholar.google.com/citations?hl=en&user=h5MPYJAAAAAJ&view_op=list_works&sortby=pubdate) · "
