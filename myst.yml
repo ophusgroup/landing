@@ -102,6 +102,8 @@ site:
           url: /resource-code
         - title: Interactive
           url: /interactive
+        - title: Diff Sim
+          url: /interactive-diffraction
         - title: Facilities
           url: /facilities
         - title: Funding
