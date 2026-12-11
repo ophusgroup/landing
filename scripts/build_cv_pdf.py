@@ -127,7 +127,7 @@ PREAMBLE = r'''
 )
 #set text(font: serif, size: 9.6pt, fill: ink, lang: "en", hyphenate: false,
   number-type: "lining")
-#set par(justify: true, leading: 0.47em, spacing: 0.75em)
+#set par(justify: true, leading: 0.33em, spacing: 0.75em)
 #show link: set text(fill: linkc)
 #set strong(delta: 300)
 #set sub(typographic: false, baseline: 0.22em, size: 0.7em)
@@ -181,7 +181,7 @@ def dated_rows(entries):
         body = "#linebreak()".join(md(l) for l in lines)
         if bullets:
             body += "#v(0.2em)" + "".join(
-                '#block(above: 0.62em, below: 0em, inset: (left: 0.9em))[#place(dx: -0.8em)[#text(fill: muted)[•]]%s]' % md(b)
+                '#block(above: 0.5em, below: 0em, inset: (left: 0.9em))[#place(dx: -0.8em)[#text(fill: muted)[•]]%s]' % md(b)
                 for b in bullets)
         rows.append("([%s], [%s])" % (esc(date).replace(" ", "~"), body))
     return "#dated(%s)\n" % ",\n  ".join(rows)

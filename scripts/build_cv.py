@@ -227,7 +227,7 @@ def load(tex_path=DEFAULT_TEX):
     if re.search(r"\\section\*\{Current Research Support", tex):
         support = tex_to_md(" ".join(" ".join(r) for r in table_rows(section(tex, "Current Research Support"))))
     dated_sections = [(t, dated_entries(table_rows(section(tex, t))))
-                      for t in ("Grants and Awards", "Teaching", "Service")]
+                      for t in ("Grants and Awards", "Teaching and Service")]
 
     pub_sec = section(tex, "Peer-Reviewed Publications")
     pubs = numbered(table_rows(pub_sec), int(re.search(r"\\setcounter\{pubno\}\{(\d+)\}", pub_sec).group(1)), bf="*")

@@ -71,13 +71,10 @@ Materials science and electron microscopy of crystalline and disordered material
 - **2017–2022** · Supporting PI, NSF [STROBE](http://strobe.colorado.edu/) Science and Technology Center (\$24 000 000).
 - **2016** · Lead PI, [Molecular Foundry](http://foundry.lbl.gov) Theme Postdocs grant for MIDI-STEM (\$600 000).
 
-## Teaching
+## Teaching and Service
 
 - **2026** · Designed and taught graduate course “Thin Film and Interface Characterization” (MATSCI 323) at Stanford University, with a public interactive [course reader](https://ophusgroup.github.io/matsci323/).
 - **2025** · Designed and taught graduate course “Transmission Electron Microscopy Analysis and Simulation,” and taught undergraduate course “[Thermodynamic Evaluation of Green Energy Technologies](https://colab.stanford.edu/articles/matsci144)” at Stanford University.
-
-## Service
-
 - **2023** · Founding Editor-in-Chief of a new journal for the [Microscopy Society of America](https://www.microscopy.org/) named [Elemental Microscopy](https://www.elementalmicroscopy.org/) focused on interactivity and data-centric publications.
 - **2020** · Joined the editorial board for journal [Micron](https://www.journals.elsevier.com/micron/editorial-board/ophus).
 - **2020-2026** · Organized the program and speakers for the 4DSTEM short course, and the machine learning, data analysis and simulation symposium at the [Microscopy and Microanalysis 2020 International Meeting](https://www.microscopy.org/MandM/2020/).
