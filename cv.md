@@ -2,7 +2,7 @@
 title: Curriculum Vitae
 description: Curriculum vitae of Colin Ophus, Associate Professor of Materials Science and Engineering at Stanford University.
 downloads:
-  - url: https://raw.githubusercontent.com/ophusgroup/landing/main/files/Colin_Ophus_CV.pdf
+  - url: https://ophusgroup.github.io/landing/files/Colin_Ophus_CV.pdf
     filename: Colin_Ophus_CV.pdf
     title: CV (PDF)
 ---
@@ -15,7 +15,7 @@ downloads:
 {}
 :::
 
-**[Download PDF](./files/Colin_Ophus_CV.pdf)**
+**[Download PDF](https://ophusgroup.github.io/landing/files/Colin_Ophus_CV.pdf)**
 
 **Colin Ophus**  
 Associate Professor, Materials Science and Engineering, Stanford University  
@@ -23,7 +23,7 @@ Associate Professor, Materials Science and Engineering, Stanford University
 
 ## Research Interests
 
-Materials science and electron microscopy of crystalline, disordered, and amorphous materials for energy, microelectronic, and quantum applications; TEM/STEM, 4D-STEM, ptychography, and atomic electron tomography; strain, orientation, and phase mapping; computational imaging and inverse problems with physics-based and ML priors; *in situ* methods; open-source simulation and analysis software.
+Materials science and electron microscopy of crystalline and disordered materials for energy, microelectronic, and quantum applications; TEM/STEM, 4D-STEM, ptychography, and atomic electron tomography; strain, orientation, and phase mapping; computational imaging and inverse problems with physics-based and ML priors; *in situ* methods; open-source simulation and analysis software.
 
 ## Professional Experience
 
@@ -44,35 +44,32 @@ Materials science and electron microscopy of crystalline, disordered, and amorph
 - **2006–2010** · **PhD** in Materials Engineering, [University of Alberta](https://ualberta.ca/), Edmonton, AB, Canada.
 - **2001–2005** · **BSc** in Engineering Physics, [University of Alberta](https://ualberta.ca/), Edmonton, AB, Canada.
 
-## Grants and Fellowships
+## Grants and Awards
 
-- **2026–2029** · Lead PI with Pete Dahlberg, SLAC LDRD, “Cryogenic 4D-STEM and EDS tomography for 3D biological imaging” (\$482 000).
-- **2026–2027** · co-PI with Kate Reidy, DARPA MXO SparkUp, “Atomic-Scale Programming of Interfaces for Resilient Electronics (ASPIRE)” (\$500 000, year 1).
+- **2026–2029** · Lead PI, SLAC LDRD, “Cryogenic 4D-STEM and EDS tomography for 3D biological imaging” (\$482 000).
+- **2026–2027** · co-PI, DARPA MXO SparkUp, “Atomic-Scale Programming of Interfaces for Resilient Electronics (ASPIRE)” (\$500 000, year 1).
 - **2026–2028** · Stanford PI, UCLA-led [Toyota Research Institute](https://www.tri.global/) grant, “An Atlas of Mechanochemistry for Amorphous Energy Storage Materials” (\$580 000 to Stanford).
-- **2026–present** · PI with Kate Reidy, [Toyota Research Institute](https://www.tri.global/), “Deep Material Priors to Fuse Experiment, Simulation and Knowledge” (\$405 000/year).
+- **2026–present** · PI, [Toyota Research Institute](https://www.tri.global/), “Deep Material Priors to Fuse Experiment, Simulation and Knowledge” (\$405 000/year).
 - **2026** · Lead PI, Stanford C-ShaRP equipment award, precession 4D-STEM system (\$604 499).
-- **2026–2028** · Faculty sponsor, Levi Palmer's Beckman Postdoc Fellowship (\$224 000).
+- **2026–2028** · Faculty sponsor, Beckman Postdoc Fellowship (\$224 000).
+- **2026** · Samsung Semiconductor Research Award.
 - **2025** · Terman Faculty Fellow, School of Engineering, Stanford University.
 - **2025** · Lead PI, Curriculum Transformation Project for undergraduate Materials Science and Engineering, Stanford (\$350 000).
 - **2025–2027** · Lead PI, [SLAC-Stanford Battery Center](https://batterycenter.slac.stanford.edu/), “Atomic Insights into Battery Materials via Advanced STEM” (\$300 000).
-- **2025–2027** · co-PI with Robert Sinclair, Doerr School Sustainability Accelerator, “NiTi Alloys for Energy-Efficient Elastocaloric Cooling” (\$300 000).
+- **2025–2027** · co-PI, Doerr School Sustainability Accelerator, “NiTi Alloys for Energy-Efficient Elastocaloric Cooling” (\$300 000).
 - **2025–2027** · PI, Samsung Electronics, “Implementation of automated 4D-STEM analysis” (\$80 000/year).
 - **2025–present** · co-PI, DOE BES SLAC [SIMES](https://simes.stanford.edu/) cryo-EM program (\$300 000/year).
 - **2024** · co-PI, DOE MSRC “Microelectronics Energy Efficiency Research Center for Advanced Technologies (MEERCAT)” (\$12 000 000).
 - **2023–2026** · Thrust Leader PI, DOE “Electron Distillery 2.0: Massive Electron Microscopy Data to Useful Information with AI/ML” (\$4 250 000).
+- **2023** · [R&D 100 Award](https://www.rdworldonline.com/2023-rd-100-award-winners/) for [py4DSTEM](https://github.com/py4dstem/py4DSTEM), our open-source 4D-STEM analysis toolkit (project lead and core developer).
+- **2022** · [Burton Medal](https://microscopy.org/search?q=ophus) in physical sciences, Microscopy Society of America, for *“distinguished contributions to the field of microscopy and microanalysis by a scientist who is less than 40 years of age.”*
+- **2022** · [Best Instrumentation and Software Paper](https://academic.oup.com/mam/pages/2022-award-winning-papers), Microscopy Society of America (first author).
 - **2021–2023** · Thrust Leader PI, DOE “4D Camera Distillery: From Massive Electron Microscopy Scattering Data to Useful Information with AI/ML” (\$4 250 000).
+- **2020** · [Molecular Foundry Outstanding Staff Service Award](https://usermeeting2020.foundry.lbl.gov/awards/), for exceptional support for users.
 - **2018–2024** · [Toyota Research Institute](https://www.tri.global/), 4D-STEM study of batteries (\$1 900 000).
 - **2018–2023** · Sole PI, [DOE Early Career Research Award](https://science.osti.gov/-/media/early-career/pdf/FY18_DOE_SC_Early_Career_Research_Program_Abstracts.pdf?la=en&hash=071BE04C4B680D5D7CDE5E150479B924C6511E44), *“Imaging Beyond the Shot Noise Limit With Quantum Electron Microscopy”* (\$2 500 000).
 - **2017–2022** · Supporting PI, NSF [STROBE](http://strobe.colorado.edu/) Science and Technology Center (\$24 000 000).
 - **2016** · Lead PI, [Molecular Foundry](http://foundry.lbl.gov) Theme Postdocs grant for MIDI-STEM (\$600 000).
-
-## Awards
-
-- **2026** · Samsung Semiconductor Research Award.
-- **2023** · [R&D 100 Award](https://www.rdworldonline.com/2023-rd-100-award-winners/) for [py4DSTEM](https://github.com/py4dstem/py4DSTEM), our open-source 4D-STEM analysis toolkit (project lead and core developer).
-- **2022** · [Burton Medal](https://microscopy.org/search?q=ophus) in physical sciences, Microscopy Society of America, for *“distinguished contributions to the field of microscopy and microanalysis by a scientist who is less than 40 years of age.”*
-- **2022** · [Best Instrumentation and Software Paper](https://academic.oup.com/mam/pages/2022-award-winning-papers), Microscopy Society of America (first author).
-- **2020** · [Molecular Foundry Outstanding Staff Service Award](https://usermeeting2020.foundry.lbl.gov/awards/), for exceptional support for users.
 
 ## Teaching
 

@@ -10,7 +10,7 @@ Writes files/Colin_Ophus_CV.pdf (linked from the top of cv.md). The .typ source 
 written next to it in a temp dir only; pass --keep-typ to keep it for debugging.
 Needs `typst` on the PATH (brew install typst).
 """
-import os, re, subprocess, sys, tempfile, datetime
+import os, re, shutil, subprocess, sys, tempfile, datetime
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_cv as cv  # noqa: E402
@@ -113,7 +113,7 @@ PREAMBLE = r'''
       set text(font: sans, size: 7.5pt, fill: muted, tracking: 0.06em)
       grid(columns: (1fr, 1fr),
         align(left, upper[Colin Ophus]),
-        align(right, upper[Curriculum Vitae]))
+        align(right, [CV]))
       v(-0.45em)
       line(length: 100%, stroke: 0.4pt + rule-c)
     }
@@ -125,7 +125,7 @@ PREAMBLE = r'''
       align(right, counter(page).display("1 of 1", both: true)))
   },
 )
-#set text(font: serif, size: 9.6pt, fill: ink, lang: "en", hyphenate: true,
+#set text(font: serif, size: 9.6pt, fill: ink, lang: "en", hyphenate: false,
   number-type: "lining")
 #set par(justify: true, leading: 0.58em, spacing: 0.75em)
 #show link: set text(fill: linkc)
@@ -211,8 +211,10 @@ def build(d):
 
     # Header
     t.append(r'''
-#text(font: sans, size: 25pt, weight: "medium", tracking: 0.02em, fill: ink)[Colin Ophus]
-#v(-1.0em)
+#grid(columns: (1fr, auto), align: (left + bottom, right + bottom),
+  text(font: sans, size: 25pt, weight: "medium", tracking: 0.02em, fill: ink)[Colin Ophus],
+  move(dy: -0.16in, image("colab_logo.png", height: 0.34in)))
+#v(-0.3em)
 #line(length: 100%, stroke: 1.4pt + accent)
 #v(0.1em)
 #grid(columns: (1fr, auto), align: (left + top, right + top),
@@ -251,9 +253,17 @@ def main():
     tmp = tempfile.mkdtemp()
     typ = os.path.join(tmp, "cv.typ")
     open(typ, "w", encoding="utf-8").write(src)
+    shutil.copy(os.path.join(ROOT, "images", "cv", "colab_logo_black.png"), os.path.join(tmp, "colab_logo.png"))
     if "--keep-typ" in sys.argv:
         print("typst source:", typ)
     subprocess.run(["typst", "compile", "--root", tmp, typ, OUT], check=True)
+    # Ask viewers to show "Colin Ophus CV" in the title bar, not the file name or a heading.
+    from pypdf import PdfReader, PdfWriter
+    from pypdf.generic import BooleanObject, DictionaryObject, NameObject
+    w = PdfWriter(clone_from=PdfReader(OUT))
+    w._root_object[NameObject("/ViewerPreferences")] = DictionaryObject(
+        {NameObject("/DisplayDocTitle"): BooleanObject(True), NameObject("/Direction"): NameObject("/L2R")})
+    w.write(OUT)
     print("wrote %s (%d publications, %d talks)" % (OUT, len(d["pubs"]), len(d["talks"])))
 
 

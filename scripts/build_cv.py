@@ -227,7 +227,7 @@ def load(tex_path=DEFAULT_TEX):
     if re.search(r"\\section\*\{Current Research Support", tex):
         support = tex_to_md(" ".join(" ".join(r) for r in table_rows(section(tex, "Current Research Support"))))
     dated_sections = [(t, dated_entries(table_rows(section(tex, t))))
-                      for t in ("Grants and Fellowships", "Awards", "Teaching", "Service")]
+                      for t in ("Grants and Awards", "Teaching", "Service")]
 
     pub_sec = section(tex, "Peer-Reviewed Publications")
     pubs = numbered(table_rows(pub_sec), int(re.search(r"\\setcounter\{pubno\}\{(\d+)\}", pub_sec).group(1)), bf="*")
@@ -247,12 +247,12 @@ def main():
     md = []
     md.append("---\ntitle: Curriculum Vitae\ndescription: Curriculum vitae of Colin Ophus, "
               "Associate Professor of Materials Science and Engineering at Stanford University.\n"
-              "downloads:\n  - url: https://raw.githubusercontent.com/ophusgroup/landing/main/files/Colin_Ophus_CV.pdf\n    filename: Colin_Ophus_CV.pdf\n    title: CV (PDF)\n---\n")
+              "downloads:\n  - url: https://ophusgroup.github.io/landing/files/Colin_Ophus_CV.pdf\n    filename: Colin_Ophus_CV.pdf\n    title: CV (PDF)\n---\n")
     md.append(":::{anywidget} ./widgets/section-nav.js\n{}\n:::\n")
     md.append(":::{anywidget} ./widgets/cv-style.js\n{}\n:::\n")
-    # The button opens the site's copy (Chrome shows it inline; MyST serves it under a hashed
-    # name). The frontmatter download icon uses the GitHub copy, which saves as Colin_Ophus_CV.pdf.
-    md.append("**[Download PDF](./files/Colin_Ophus_CV.pdf)**\n")
+    # GitHub Pages serves the repo copy under a clean name and Chrome opens it inline
+    # (MyST would rename ./files/... to a hashed name).
+    md.append("**[Download PDF](https://ophusgroup.github.io/landing/files/Colin_Ophus_CV.pdf)**\n")
     md.append("**Colin Ophus**  \nAssociate Professor, Materials Science and Engineering, Stanford University  \n"
               "[cophus@stanford.edu](mailto:cophus@stanford.edu) · "
               "[Google Scholar](https://scholar.google.com/citations?hl=en&user=h5MPYJAAAAAJ&view_op=list_works&sortby=pubdate) · "
