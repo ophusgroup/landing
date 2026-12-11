@@ -213,8 +213,9 @@ def build(d):
     t.append(r'''
 #grid(columns: (1fr, auto), align: (left + bottom, right + bottom),
   text(font: sans, size: 25pt, weight: "medium", tracking: 0.02em, fill: ink)[Colin Ophus],
-  move(dy: -0.16in, image("colab_logo.png", height: 0.34in)))
-#v(-0.3em)
+  // "Lab" letters match the name's cap height (Avenir 0.708 em) and sit on its baseline.
+  move(dy: 25pt * 0.708 * 15 / 365, image("colab_logo.png", height: 25pt * 0.708 * 396 / 365)))
+#v(-0.12em)
 #line(length: 100%, stroke: 1.4pt + accent)
 #v(0.1em)
 #grid(columns: (1fr, auto), align: (left + top, right + top),
