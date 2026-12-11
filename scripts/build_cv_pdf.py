@@ -213,9 +213,9 @@ def build(d):
     t.append(r'''
 #grid(columns: (1fr, auto), align: (left + bottom, right + bottom),
   text(font: sans, size: 25pt, weight: "medium", tracking: 0.02em, fill: ink)[Colin Ophus],
-  // "Lab" (rows 36-401 of the 436 px logo image) matches the name's cap height (Avenir 0.708 em)
-  // and sits on its baseline.
-  move(dy: 25pt * 0.708 * (436 - 401) / 365, image("colab_logo.png", height: 25pt * 0.708 * 436 / 365)))
+  // Vector logo: "Lab" spans 33.4-393.8 of the image's 430.2 units, sized to the name's cap height
+  // (Avenir 0.708 em) and set on its baseline.
+  move(dy: 25pt * 0.708 * (430.2 - 393.8) / 360.4, image("colab_logo.svg", height: 25pt * 0.708 * 430.2 / 360.4)))
 #v(-0.12em)
 #line(length: 100%, stroke: 1.4pt + accent)
 #v(0.1em)
@@ -263,7 +263,7 @@ def main():
     tmp = tempfile.mkdtemp()
     typ = os.path.join(tmp, "cv.typ")
     open(typ, "w", encoding="utf-8").write(src)
-    shutil.copy(os.path.join(ROOT, "images", "cv", "colab_logo_simple_black.png"), os.path.join(tmp, "colab_logo.png"))
+    shutil.copy(os.path.join(ROOT, "images", "cv", "colab_logo_13_lattice.svg"), os.path.join(tmp, "colab_logo.svg"))
     if "--keep-typ" in sys.argv:
         print("typst source:", typ)
     subprocess.run(["typst", "compile", "--root", tmp, typ, OUT], check=True)
