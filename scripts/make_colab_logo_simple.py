@@ -24,7 +24,7 @@ STROKE = 64                              # stroke width of "L" in the source
 # each letter (K rows from centre to stroke): the stroke reads as one line of large dots.
 hy = (half - STROKE / 2) / K
 hx = 2 * hy / np.sqrt(3)
-GROW = 0.35 * hy                         # glyphs pushed outward: outer spots brighter, inner dimmer
+GROW = 0.2 * hy                          # glyphs pushed outward so spots outside and inside the ring balance
 BLUR = 0.22 * hx                         # blur of the glyphs before sampling
 OPEN = 48                                # C opening, degrees either side of the right
 CENTRE = 0.8                             # relative strength of the O's centre spot
