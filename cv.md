@@ -433,7 +433,7 @@ Materials science and electron microscopy of crystalline and disordered material
 | December 11 | Invited speaker, 2026 Nanoscale Imaging Symposium (NIS), Rice University, Houston, TX, USA |
 | October 11–13 | Invited speaker, Duke-ORNL Workshop on Advanced Microscopy and Data-Driven Materials Science, Duke University, Durham, NC, USA |
 | September 11 | Invited speaker, Diamond Light Source, Didcot, UK |
-| September 2 | Invited speaker and symposium co-organizer, “Diffraction and 4D-STEM: Advances in Experimentation, Analysis, and Interpretation,” 21st International Microscopy Congress (IMC21), Liverpool, UK |
+| September 2 | Invited speaker and symposium co-organizer, *“Diffraction and 4D-STEM: Advances in Experimentation, Analysis, and Interpretation,”* 21st International Microscopy Congress (IMC21), Liverpool, UK |
 | August | Invited speaker, IUCr 2026 Congress, and lecturer, IUCr Satellite School on Crystallography, Calgary, Alberta, Canada |
 | August | Invited speaker, Microscopy and Microanalysis 2026, Milwaukee, WI, USA |
 | July 12–15 | Invited speaker, IEEE International Conference on Computational Photography (ICCP 2026), Princeton, NJ, USA |
@@ -454,11 +454,11 @@ Materials science and electron microscopy of crystalline and disordered material
 | September 16–17 | Invited speaker, 4D-STEM Workshop at the University of Leeds, Leeds, UK |
 | August 13 | Invited speaker, Alabama Materials Institute workshop for launch of Spectra Ultra, Tuscaloosa, AL, USA |
 | July 27–31 | Microscopy and Microanalysis 2025, 4 invited talks and 1 all-day summer short course, Salt Lake City, UT, USA |
-| July 21–24 | Invited speaker, ACEM symposium “Bridging Electron Microscopy in Life Sciences and Material Sciences: Common Challenges and Opportunities,” Berlin, Germany |
+| July 21–24 | Invited speaker, ACEM symposium *“Bridging Electron Microscopy in Life Sciences and Material Sciences: Common Challenges and Opportunities,”* Berlin, Germany |
 | June | Invited speaker and workshop instructor, CCEM summer school, Hamilton, Ontario, Canada |
 | June | Invited speaker, Canadian Centre for Electron Microscopy (CCEM) Spectra Ultra grand opening workshop, Hamilton, Ontario, Canada |
 | May 27–29 | Invited speaker, Continuous Science Foundation workshop, Banff, Alberta, Canada |
-| April 7 | Invited tutorial speaker, MRS tutorial: 4D-STEM analysis of materials *in situ* / in operando, Seattle, WA, USA |
+| April 7 | Invited tutorial speaker, MRS tutorial: 4D-STEM analysis of materials *in situ* / *operando*, Seattle, WA, USA |
 | April 25 | Invited speaker, Minnesota Microscopy Society conference, Chaska, MN, USA |
 | March 21 | Invited seminar speaker, University of California, Berkeley, CA, USA |
 
@@ -468,7 +468,7 @@ Materials science and electron microscopy of crystalline and disordered material
 |:--|:--|
 | December 3 | Invited speaker (remote), 2nd China 4D-STEM Forum |
 | November 6 | Invited speaker, NIMS Award Symposium, Japan |
-| November 1 | Invited speaker, National Nanotechnology Initiative, “Nanometrology Involving Big Data, AI, and Modeling” |
+| November 1 | Invited speaker, National Nanotechnology Initiative, *“Nanometrology Involving Big Data, AI, and Modeling”* |
 | October 23 | Invited speaker, TESCAN TENSOR Launch, Tempe, AZ, USA |
 | October 9 | Department colloquium speaker, Department of Materials Science and Engineering, Stanford University, Stanford, CA, USA |
 | September | Invited speaker, ELMINA 2024, Belgrade, Serbia |
@@ -501,7 +501,7 @@ Materials science and electron microscopy of crystalline and disordered material
 | June 11–16 | Invited keynote speaker, IUMAS, Banff, Canada |
 | May 22–23 | Plenary speaker, ISM2023, Jerusalem, Israel |
 | May 21–24 | Department seminar, and associated py4DSTEM workshop instructor at both Weismann Institute and Technion Rehovot and Haifa, Israel |
-| April | Workshop instructor, py4DSTEM workshop “Guidelines for Performing 4D-STEM Characterization,” Imperial College London, UK |
+| April | Workshop instructor, py4DSTEM workshop *“Guidelines for Performing 4D-STEM Characterization,”* Imperial College London, UK |
 | April 20 | Invited speaker, APS workshop |
 | March 1 | Invited speaker, Microscopy Conference 2023, Darmstadt, Germany |
 | January 9–13 | Lecturer and workshop instructor, 2023 Arizona Winter School on HREM, Tempe, AZ, USA |

@@ -118,6 +118,7 @@ def tex_to_md(s, bf="**"):
     s = s.replace("\x00", "{").replace("\x01", "}`").replace("\x02", "`")
     # Latin phrases in italics, unless the source already italicized them
     s = re.sub(r"(?<![*\w])in (situ)(?![\w*])", lambda m: "*" + m.group(0)[:2] + "\u00a0" + m.group(1) + "*", s, flags=re.I)
+    s = re.sub(r"(?<![*\w])(in )?operando(?![\w*])", lambda m: "*" + m.group(0).replace(" ", "\u00a0") + "*", s, flags=re.I)
     return s
 
 
@@ -195,6 +196,8 @@ def talk_row(text):
     date = re.sub(r"\s*[–-]\s*", "–", m.group(1).strip())
     date = re.sub(r"[A-Za-z]+\.?", lambda w: month(w.group(0)), date)
     rest = m.group(2)
+    # Talk and symposium titles in quotes are set in italics.
+    rest = re.sub(r"“([^”*]+)”", r"*“\1”*", rest)
     return date, rest[:1].upper() + rest[1:]
 
 
