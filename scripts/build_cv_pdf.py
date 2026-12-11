@@ -99,11 +99,11 @@ PREAMBLE = r'''
 #let ink = rgb("#1d1d1f")
 #let muted = rgb("#6b6f76")
 #let rule-c = rgb("#d9d4cf")
-#let linkc = rgb("#1f4e79")
+#let linkc = rgb("#0b62d6")
 #let sans = ("Avenir Next", "Helvetica Neue")
 #let serif = ("Charter", "Libertinus Serif")
 
-#set document(title: "Colin Ophus: Curriculum Vitae", author: "Colin Ophus",
+#set document(title: "Colin Ophus CV", author: "Colin Ophus",
   keywords: ("electron microscopy", "4D-STEM", "ptychography", "materials science"))
 #set page(
   paper: "us-letter",
@@ -133,23 +133,22 @@ PREAMBLE = r'''
 #set sub(typographic: false, baseline: 0.22em, size: 0.7em)
 #set super(typographic: false, baseline: -0.42em, size: 0.7em)
 
-#let section(title) = {
-  v(1.25em, weak: true)
+// Sections are real headings, so the PDF gets bookmarks named after them.
+#show heading.where(level: 1): it => {
+  v(1.9em, weak: true)
   block(sticky: true, below: 0.75em, {
     set text(font: sans, size: 10.5pt, weight: "semibold", fill: accent, tracking: 0.12em)
-    upper(title)
-    v(-0.55em)
-    line(length: 100%, stroke: 0.7pt + accent)
+    block(width: 100%, inset: (bottom: 3.5pt), stroke: (bottom: 0.7pt + accent), upper(it.body))
   })
 }
+#let section(title) = heading(level: 1, title)
 
-// zero-width strut in the body font: puts a label's first baseline exactly on the body text's
 #let strut = box(width: 0pt, hide(text(font: serif, size: 9.6pt)[Hg]))
 #let datecol(d) = { set par(justify: false); strut; text(font: sans, size: 8.2pt, weight: "medium", fill: muted, d) }
 
 // two-column dated list: (date, body) pairs
 #let dated(..rows) = grid(
-  columns: (0.92in, 1fr), column-gutter: 0.16in, row-gutter: 0.72em,
+  columns: (0.92in, 1fr), column-gutter: 0.16in, row-gutter: 1.0em,
   ..rows.pos().map(r => (datecol(r.at(0)), r.at(1))).flatten())
 
 #let yearhead(y) = block(sticky: true, above: 1.0em, below: 0.6em, {
@@ -160,7 +159,7 @@ PREAMBLE = r'''
 
 // numbered entries: (number, body)
 #let talks(..rows) = grid(
-  columns: (0.34in, 0.78in, 1fr), column-gutter: (0.12in, 0.06in), row-gutter: 0.55em,
+  columns: (0.34in, 0.62in, 1fr), column-gutter: (0.12in, 0.06in), row-gutter: 0.55em,
   ..rows.pos().map(r => (
     align(right, { strut; text(font: sans, size: 7.8pt, fill: muted, r.at(0)) }),
     { set par(justify: false); strut; text(font: sans, size: 7.8pt, fill: muted, r.at(1)) },
@@ -196,8 +195,13 @@ def numbered_rows(items, year_of, text_of, fn="numbered"):
     return "".join(out)
 
 
+SHORT_MONTHS = {"January": "Jan", "February": "Feb", "August": "Aug", "September": "Sept",
+                "October": "Oct", "November": "Nov", "December": "Dec"}
+
+
 def talk_text(it, year):
     date, desc = cv.talk_row(re.sub(r"^%s\s*" % year, "", it[1]).lstrip(", "))
+    date = re.sub(r"[A-Z][a-z]+", lambda m: SHORT_MONTHS.get(m.group(0), m.group(0)), date)
     return "[%s], [%s]" % (esc(date).replace(" ", "~"), md(desc))
 
 
@@ -207,12 +211,12 @@ def build(d):
 
     # Header
     t.append(r'''
-#grid(columns: (1fr, auto), align: (left + bottom, right + bottom),
-  {
-    text(font: sans, size: 25pt, weight: "medium", tracking: 0.02em, fill: ink)[Colin Ophus]
-    v(0.15em)
-    text(font: sans, size: 9.6pt, fill: muted)[Associate Professor, Materials Science and Engineering \ Stanford University]
-  },
+#text(font: sans, size: 25pt, weight: "medium", tracking: 0.02em, fill: ink)[Colin Ophus]
+#v(-1.0em)
+#line(length: 100%, stroke: 1.4pt + accent)
+#v(0.1em)
+#grid(columns: (1fr, auto), align: (left + top, right + top),
+  text(font: sans, size: 9.6pt, fill: muted)[Associate Professor, Materials Science and Engineering \ Stanford University],
   [
     #set text(font: sans, size: 8.6pt, fill: muted)
     #set par(leading: 0.5em)
@@ -222,19 +226,17 @@ def build(d):
     #link("https://orcid.org/0000-0003-2348-8558")[ORCID] #text(fill: rule-c)[ | ]
     #link("https://github.com/cophus")[GitHub]
   ])
-#v(0.55em)
-#line(length: 100%, stroke: 1.4pt + accent)
+#v(-0.5em)
 #v(0.2em)
 ''')
     t.append("#section[Research Interests]\n%s\n" % md(d["interests"]))
     t.append("#section[Professional Experience]\n" + dated_rows(d["experience"]))
     t.append("#section[Education]\n" + dated_rows(d["education"]))
-    t.append("#section[Current Research Support]\n%s\n" % md(d["support"]))
-    t.append("#section[Grants and Awards]\n" + dated_rows(d["grants"]))
-    t.append("#section[Academic Service and Teaching]\n" + dated_rows(d["academic"]))
-    t.append("#section[Peer-Reviewed Publications]\n"
-             "#block(sticky: true, below: 0.2em, text(font: sans, size: 8.4pt, fill: muted)[%d peer-reviewed publications, newest first.])\n"
-             % len(d["pubs"]))
+    if d["support"]:
+        t.append("#section[Current Research Support]\n%s\n" % md(d["support"]))
+    for title, entries in d["dated_sections"]:
+        t.append("#section[%s]\n" % esc(title) + dated_rows(entries))
+    t.append("#section[Peer-Reviewed Publications]\n")
     t.append(numbered_rows(d["pubs"], cv.pub_year, lambda it, y: "[%s]" % md(it[1])))
     t.append("#section[Book Chapters]\n" + "".join(
         "#block(below: 0.6em)[%s]\n" % md(c) for c in d["chapters"]))

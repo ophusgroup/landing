@@ -116,6 +116,8 @@ def tex_to_md(s, bf="**"):
     s = re.sub(r"\s+([,.;])", r"\1", s)
     s = re.sub(r"\s*–\s*(?=\d)", "–", s)  # "2010 --2012" -> "2010–2012"
     s = s.replace("\x00", "{").replace("\x01", "}`").replace("\x02", "`")
+    # Latin phrases in italics, unless the source already italicized them
+    s = re.sub(r"(?<![*\w])in (situ)(?![\w*])", lambda m: "*" + m.group(0)[:2] + "\u00a0" + m.group(1) + "*", s, flags=re.I)
     return s
 
 
@@ -182,14 +184,17 @@ MONTHS = {m[:3]: m for m in ("January February March April May June July August 
 
 
 def talk_row(text):
-    """Split a talk into (date, description) for the chart; month spellings are normalized."""
+    """Split a talk into (date, description) for the chart; month spellings are normalized.
+    Dates look like "May", "May 3", "May 3–5", "July–August" or "July 31–August 2"."""
     def month(name):
         return MONTHS.get(name[:3].title(), name)
-    m = re.match(r"([A-Za-z]+\.?)(?:\s*[–-]\s*([A-Za-z]+\.?))?((?:\s*\d+)?(?:\s*[–-]\s*\d+)?)\s*,\s*(.*)", text)
-    if not m or m.group(1)[:3].title() not in MONTHS:
+    m = re.match(r"((?:[A-Za-z]+\.?|\d+|[–-]|\s)+?)\s*,\s*(.*)", text)
+    words = re.findall(r"[A-Za-z]+", m.group(1)) if m else []
+    if not words or any(w[:3].title() not in MONTHS for w in words):
         return "", text[:1].upper() + text[1:]
-    date = month(m.group(1)) + ("–" + month(m.group(2)) if m.group(2) else "") + m.group(3).rstrip()
-    rest = m.group(4)
+    date = re.sub(r"\s*[–-]\s*", "–", m.group(1).strip())
+    date = re.sub(r"[A-Za-z]+\.?", lambda w: month(w.group(0)), date)
+    rest = m.group(2)
     return date, rest[:1].upper() + rest[1:]
 
 
@@ -218,9 +223,11 @@ def load(tex_path=DEFAULT_TEX):
     interests = tex_to_md(" ".join(" ".join(r) for r in table_rows(section(tex, "Research Interests"))))
     experience = dated_entries(table_rows(section(tex, "Professional Experience")))
     education = dated_entries(table_rows(section(tex, "Education")))
-    support = tex_to_md(" ".join(" ".join(r) for r in table_rows(section(tex, "Current Research Support"))))
-    grants = dated_entries(table_rows(section(tex, "Selected Grants, Awards, and Scholarships")))
-    academic = dated_entries(table_rows(section(tex, "Academic Experience")))
+    support = ""  # optional: Colin may comment this section out of the LaTeX
+    if re.search(r"\\section\*\{Current Research Support", tex):
+        support = tex_to_md(" ".join(" ".join(r) for r in table_rows(section(tex, "Current Research Support"))))
+    dated_sections = [(t, dated_entries(table_rows(section(tex, t))))
+                      for t in ("Grants and Fellowships", "Awards", "Teaching", "Service")]
 
     pub_sec = section(tex, "Peer-Reviewed Publications")
     pubs = numbered(table_rows(pub_sec), int(re.search(r"\\setcounter\{pubno\}\{(\d+)\}", pub_sec).group(1)), bf="*")
@@ -229,20 +236,22 @@ def load(tex_path=DEFAULT_TEX):
     talks = numbered(table_rows(talk_sec), int(re.search(r"\\setcounter\{pubno\}\{(\d+)\}", talk_sec).group(1)))
 
     return dict(interests=interests, experience=experience, education=education, support=support,
-                grants=grants, academic=academic, pubs=pubs, chapters=chapters, talks=talks)
+                dated_sections=dated_sections, pubs=pubs, chapters=chapters, talks=talks)
 
 
 def main():
     d = load(sys.argv[1] if len(sys.argv) > 1 else DEFAULT_TEX)
     interests, experience, education, support = d["interests"], d["experience"], d["education"], d["support"]
-    grants, academic, pubs, chapters, talks = d["grants"], d["academic"], d["pubs"], d["chapters"], d["talks"]
+    pubs, chapters, talks = d["pubs"], d["chapters"], d["talks"]
 
     md = []
     md.append("---\ntitle: Curriculum Vitae\ndescription: Curriculum vitae of Colin Ophus, "
               "Associate Professor of Materials Science and Engineering at Stanford University.\n"
-              "downloads:\n  - file: ./files/Colin_Ophus_CV.pdf\n    title: CV (PDF)\n---\n")
+              "downloads:\n  - url: https://raw.githubusercontent.com/ophusgroup/landing/main/files/Colin_Ophus_CV.pdf\n    filename: Colin_Ophus_CV.pdf\n    title: CV (PDF)\n---\n")
     md.append(":::{anywidget} ./widgets/section-nav.js\n{}\n:::\n")
     md.append(":::{anywidget} ./widgets/cv-style.js\n{}\n:::\n")
+    # The button opens the site's copy (Chrome shows it inline; MyST serves it under a hashed
+    # name). The frontmatter download icon uses the GitHub copy, which saves as Colin_Ophus_CV.pdf.
     md.append("**[Download PDF](./files/Colin_Ophus_CV.pdf)**\n")
     md.append("**Colin Ophus**  \nAssociate Professor, Materials Science and Engineering, Stanford University  \n"
               "[cophus@stanford.edu](mailto:cophus@stanford.edu) · "
@@ -252,9 +261,10 @@ def main():
     md.append("## Research Interests\n\n" + interests + "\n")
     md.append("## Professional Experience\n\n" + dated_list(experience))
     md.append("## Education\n\n" + dated_list(education))
-    md.append("## Current Research Support\n\n" + support + "\n")
-    md.append("## Grants and Awards\n\n" + dated_list(grants))
-    md.append("## Academic Service and Teaching\n\n" + dated_list(academic))
+    if support:
+        md.append("## Current Research Support\n\n" + support + "\n")
+    for title, entries in d["dated_sections"]:
+        md.append("## %s\n\n" % title + dated_list(entries))
 
     md.append("## Peer-Reviewed Publications\n")
     for year, items in by_year(pubs, pub_year):

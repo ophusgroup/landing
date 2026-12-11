@@ -2,7 +2,8 @@
 title: Curriculum Vitae
 description: Curriculum vitae of Colin Ophus, Associate Professor of Materials Science and Engineering at Stanford University.
 downloads:
-  - file: ./files/Colin_Ophus_CV.pdf
+  - url: https://raw.githubusercontent.com/ophusgroup/landing/main/files/Colin_Ophus_CV.pdf
+    filename: Colin_Ophus_CV.pdf
     title: CV (PDF)
 ---
 
@@ -22,12 +23,12 @@ Associate Professor, Materials Science and Engineering, Stanford University
 
 ## Research Interests
 
-TEM/STEM; 4D-STEM; electron ptychography; atomic electron tomography (AET); strain, orientation, and phase mapping; computational imaging and inverse problems with physics-based and generative ML priors; in situ and time-resolved methods; instrumentation and acquisition workflows; open-source simulation and analysis software.
+Materials science and electron microscopy of crystalline, disordered, and amorphous materials for energy, microelectronic, and quantum applications; TEM/STEM, 4D-STEM, ptychography, and atomic electron tomography; strain, orientation, and phase mapping; computational imaging and inverse problems with physics-based and ML priors; *in situ* methods; open-source simulation and analysis software.
 
 ## Professional Experience
 
 - **2024–present** · **Associate Professor**, [Materials Science and Engineering](https://mse.stanford.edu/), Stanford University.  
-  **L&S Family Center Fellow in Energy and Sustainability**, [Precourt Institute for Energy](https://energy.stanford.edu/), Stanford University.
+  **L&S Family Center Fellow in Energy and Sustainability**, [Precourt Institute for Energy](https://energy.stanford.edu/), Stanford.
   - Research & teaching in materials science, data science, & electron microscopy.
 - **2016–2024** · **Staff Scientist**, [Molecular Foundry](http://foundry.lbl.gov/), [Berkeley National Lab](http://www.lbl.gov/), Berkeley, CA.
   - Led an independent research program in materials science and microscopy, including writing grant applications both individually and in collaborations.
@@ -40,44 +41,46 @@ TEM/STEM; 4D-STEM; electron ptychography; atomic electron tomography (AET); stra
 
 ## Education
 
-- **2006 Jan–2010 Apr** · **PhD** in Materials Engineering, [University of Alberta](https://ualberta.ca/), Edmonton, AB, Canada.
-- **2001 Sept–2005 Dec** · **BSc** in Engineering Physics, [University of Alberta](https://ualberta.ca/), Edmonton, AB, Canada.
+- **2006–2010** · **PhD** in Materials Engineering, [University of Alberta](https://ualberta.ca/), Edmonton, AB, Canada.
+- **2001–2005** · **BSc** in Engineering Physics, [University of Alberta](https://ualberta.ca/), Edmonton, AB, Canada.
 
-## Current Research Support
+## Grants and Fellowships
 
-Stanford University; US Department of Energy, [Basic Energy Sciences](https://www.energy.gov/science/bes/basic-energy-sciences), including the [SLAC ESTEEM](https://esteem.slac.stanford.edu/) Energy Frontier Research Center; [SLAC-Stanford Battery Center](https://batterycenter.slac.stanford.edu/); SLAC [SIMES](https://simes.stanford.edu/); SLAC Laboratory Directed Research and Development; DARPA; Stanford Doerr School of Sustainability Accelerator; Samsung Electronics Corporation; Toyota Research Institute (two projects).
-
-## Grants and Awards
-
-- **2026** · Recipient of Samsung Semiconductor Research Award.
 - **2026–2029** · Lead PI with Pete Dahlberg, SLAC LDRD, “Cryogenic 4D-STEM and EDS tomography for 3D biological imaging” (\$482 000).
-- **2026–2027** · co-PI with Kate Reidy, DARPA MXO SparkUp award, “Atomic-Scale Programming of Interfaces for Resilient Electronics (ASPIRE)” (\$500 000, year 1).
+- **2026–2027** · co-PI with Kate Reidy, DARPA MXO SparkUp, “Atomic-Scale Programming of Interfaces for Resilient Electronics (ASPIRE)” (\$500 000, year 1).
 - **2026–2028** · Stanford PI, UCLA-led [Toyota Research Institute](https://www.tri.global/) grant, “An Atlas of Mechanochemistry for Amorphous Energy Storage Materials” (\$580 000 to Stanford).
-- **2026–present** · PI with Kate Reidy, [Toyota Research Institute](https://www.tri.global/) grant, “Deep Material Priors to Fuse Experiment, Simulation and Knowledge” (\$405 000/year).
-- **2026** · Lead PI, Stanford C-ShaRP equipment award for a precession 4D-STEM system (\$604 499).
-- **2026–2028** · Faculty sponsor for Levi Palmer's Beckman Postdoc Fellowship (\$224 000).
-- **2025** · Named a Terman Faculty Fellow in the School of Engineering, Stanford University.
-- **2025** · Lead PI for a Curriculum Transformation Project grant for Undergraduate Materials Science and Engineering at Stanford University (\$350 000).
-- **2025–2027** · Lead PI, [SLAC-Stanford Battery Center](https://batterycenter.slac.stanford.edu/) grant, “Atomic Insights into Battery Materials via Advanced STEM” (\$300 000).
+- **2026–present** · PI with Kate Reidy, [Toyota Research Institute](https://www.tri.global/), “Deep Material Priors to Fuse Experiment, Simulation and Knowledge” (\$405 000/year).
+- **2026** · Lead PI, Stanford C-ShaRP equipment award, precession 4D-STEM system (\$604 499).
+- **2026–2028** · Faculty sponsor, Levi Palmer's Beckman Postdoc Fellowship (\$224 000).
+- **2025** · Terman Faculty Fellow, School of Engineering, Stanford University.
+- **2025** · Lead PI, Curriculum Transformation Project for undergraduate Materials Science and Engineering, Stanford (\$350 000).
+- **2025–2027** · Lead PI, [SLAC-Stanford Battery Center](https://batterycenter.slac.stanford.edu/), “Atomic Insights into Battery Materials via Advanced STEM” (\$300 000).
 - **2025–2027** · co-PI with Robert Sinclair, Doerr School Sustainability Accelerator, “NiTi Alloys for Energy-Efficient Elastocaloric Cooling” (\$300 000).
-- **2025–2027** · PI, Samsung Electronics grant, “Implementation of automated 4D-STEM analysis” (\$80 000/year).
+- **2025–2027** · PI, Samsung Electronics, “Implementation of automated 4D-STEM analysis” (\$80 000/year).
 - **2025–present** · co-PI, DOE BES SLAC [SIMES](https://simes.stanford.edu/) cryo-EM program (\$300 000/year).
-- **2024** · co-PI on DOE MSRC grant, “Microelectronics Energy Efficiency Research Center for Advanced Technologies (MEERCAT),” (\$12 000 000)
-- **2023** · [py4DSTEM](https://github.com/py4dstem/py4DSTEM) was awarded an [R&D 100 Award](https://www.rdworldonline.com/2023-rd-100-award-winners/). I am both one of the core developers, and the project lead of this open source toolkit for 4D-STEM analysis.
-- **2023–2026** · Thrust Leader PI for Electron Distillery 2.0: Massive Electron Microscopy Data to Useful Information with AI/ML, funded by the US Dept. of Energy (\$4 250 000).
-- **2022** · Recipient of the [Burton Medal](https://microscopy.org/search?q=ophus) in physical sciences from the Microscopy Society of America, for *“distinguished contributions to the field of microscopy and microanalysis by a scientist who is less than 40 years of age.”*
-- **2022** · First author on a manuscript which was awarded [Best Instrumentation and Software Paper](https://academic.oup.com/mam/pages/2022-award-winning-papers) in 2022 from the Microscopy Society of America.
-- **2021–2023** · Thrust Leader PI for 4D Camera Distillery: From Massive Electron Microscopy Scattering Data to Useful Information with AI/ML, funded by the US Department of Energy (\$4 250 000).
-- **2020** · Recipient of the [2020 Molecular Foundry Outstanding Staff Service Award](https://usermeeting2020.foundry.lbl.gov/awards/), in recognition of exceptional support for users.
-- **2018–2024** · [Toyota Research Institute](https://www.tri.global/) grant for 4D-STEM study of batteries (\$1 900 000).
-- **2018–2023** · Sole PI for [Department of Energy Early Career Research Award](https://science.osti.gov/-/media/early-career/pdf/FY18_DOE_SC_Early_Career_Research_Program_Abstracts.pdf?la=en&hash=071BE04C4B680D5D7CDE5E150479B924C6511E44) for *“Imaging Beyond the Shot Noise Limit With Quantum Electron Microscopy”* (\$2 500 000).
-- **2017–2022** · Supporting PI for [STROBE STC](http://strobe.colorado.edu/) funded by the USA NSF (\$24 000 000).
-- **2016** · Lead PI for [Foundry Theme Postdocs](http://foundry.lbl.gov) grant for MIDI-STEM (\$600 000).
+- **2024** · co-PI, DOE MSRC “Microelectronics Energy Efficiency Research Center for Advanced Technologies (MEERCAT)” (\$12 000 000).
+- **2023–2026** · Thrust Leader PI, DOE “Electron Distillery 2.0: Massive Electron Microscopy Data to Useful Information with AI/ML” (\$4 250 000).
+- **2021–2023** · Thrust Leader PI, DOE “4D Camera Distillery: From Massive Electron Microscopy Scattering Data to Useful Information with AI/ML” (\$4 250 000).
+- **2018–2024** · [Toyota Research Institute](https://www.tri.global/), 4D-STEM study of batteries (\$1 900 000).
+- **2018–2023** · Sole PI, [DOE Early Career Research Award](https://science.osti.gov/-/media/early-career/pdf/FY18_DOE_SC_Early_Career_Research_Program_Abstracts.pdf?la=en&hash=071BE04C4B680D5D7CDE5E150479B924C6511E44), *“Imaging Beyond the Shot Noise Limit With Quantum Electron Microscopy”* (\$2 500 000).
+- **2017–2022** · Supporting PI, NSF [STROBE](http://strobe.colorado.edu/) Science and Technology Center (\$24 000 000).
+- **2016** · Lead PI, [Molecular Foundry](http://foundry.lbl.gov) Theme Postdocs grant for MIDI-STEM (\$600 000).
 
-## Academic Service and Teaching
+## Awards
+
+- **2026** · Samsung Semiconductor Research Award.
+- **2023** · [R&D 100 Award](https://www.rdworldonline.com/2023-rd-100-award-winners/) for [py4DSTEM](https://github.com/py4dstem/py4DSTEM), our open-source 4D-STEM analysis toolkit (project lead and core developer).
+- **2022** · [Burton Medal](https://microscopy.org/search?q=ophus) in physical sciences, Microscopy Society of America, for *“distinguished contributions to the field of microscopy and microanalysis by a scientist who is less than 40 years of age.”*
+- **2022** · [Best Instrumentation and Software Paper](https://academic.oup.com/mam/pages/2022-award-winning-papers), Microscopy Society of America (first author).
+- **2020** · [Molecular Foundry Outstanding Staff Service Award](https://usermeeting2020.foundry.lbl.gov/awards/), for exceptional support for users.
+
+## Teaching
 
 - **2026** · Designed and taught graduate course “Thin Film and Interface Characterization” (MATSCI 323) at Stanford University, with a public interactive [course reader](https://ophusgroup.github.io/matsci323/).
 - **2025** · Designed and taught graduate course “Transmission Electron Microscopy Analysis and Simulation,” and taught undergraduate course “[Thermodynamic Evaluation of Green Energy Technologies](https://colab.stanford.edu/articles/matsci144)” at Stanford University.
+
+## Service
+
 - **2023** · Founding Editor-in-Chief of a new journal for the [Microscopy Society of America](https://www.microscopy.org/) named [Elemental Microscopy](https://www.elementalmicroscopy.org/) focused on interactivity and data-centric publications.
 - **2020** · Joined the editorial board for journal [Micron](https://www.journals.elsevier.com/micron/editorial-board/ophus).
 - **2020-2026** · Organized the program and speakers for the 4DSTEM short course, and the machine learning, data analysis and simulation symposium at the [Microscopy and Microanalysis 2020 International Meeting](https://www.microscopy.org/MandM/2020/).
@@ -93,10 +96,10 @@ Stanford University; US Department of Energy, [Basic Energy Sciences](https://ww
 - **271.** VV Radmilović, **C Ophus**, P Ercius, and VR Radmilović, [Correlative 3D Electron Tomography and Nanobeam 4D-STEM Mapping of Orientation and Strain in Welded Silver Nanowires](https://hdl.handle.net/10.1002%2Fsmll.76393), *Small*, e76393 (2026).
 - **270.** A Koishi, C Weeraratna, M Ahmed, C Zhu, W Dong, KC Bustillo, **C Ophus**, P Zarzycki, LN Lammers, and ML Whittaker, [Bicarbonate Liquid Condensate Controls Manganese Partitioning in Calcite](https://hdl.handle.net/10.1021%2Facs.inorgchem.6c02302), *Inorganic Chemistry 65*, 24116 (2026).
 - **269.** SK Catalina, K Frohna, WL Thompson, KJ Harmon, D Yoon, J Wang, **C Ophus**, DN Congreve, and WC Chueh, [Visualizing degradation in anode-free high-capacity aqueous tin metal batteries across cell lifetime](https://hdl.handle.net/10.1039%2Fd6ee04917f), *Energy & Environmental Science 19*, 7746 (2026).
-- **268.** AS McKeown-Green, P Moradifar, Z Zhang, C Lim, A Barnum, L Yuan, R Sinclair, F Abild-Pedersen, **C Ophus**, and JA Dionne, [In Situ Gas-Cell Electron Microscopy Reveals Pressure-Selected Restructuring Pathways in AuRu Ammonia Catalysts](https://hdl.handle.net/10.1021%2Fjacs.6c08457), *Journal of the American Chemical Society 148*, 39609 (2026).
+- **268.** AS McKeown-Green, P Moradifar, Z Zhang, C Lim, A Barnum, L Yuan, R Sinclair, F Abild-Pedersen, **C Ophus**, and JA Dionne, [*In Situ* Gas-Cell Electron Microscopy Reveals Pressure-Selected Restructuring Pathways in AuRu Ammonia Catalysts](https://hdl.handle.net/10.1021%2Fjacs.6c08457), *Journal of the American Chemical Society 148*, 39609 (2026).
 - **267.** N Scherz, S Anand, **C Ophus**, T Holstun, M Scott, TP Mishra, and G Ceder, [Crystallographic challenges in microscopy of multi-domain spinel materials](https://hdl.handle.net/10.1039%2Fd6ta05906f), *Journal of Materials Chemistry A 14*, 36711 (2026).
 - **266.** M Palos, L Spillane, G Topore, Y Li, D Pesquera, **C Ophus**, SM Ribet, and MS Conroy, [Programable Beam Control for Electron Energy-Loss Spectroscopy and Ptychography](https://hdl.handle.net/10.1093%2Fmam/ozag080), *Microscopy and Microanalysis 32*, ozag080 (2026).
-- **265.** S Lee and **C Ophus**, [5D-STEM of energy materials: Recording real and reciprocal space dynamics via in situ 4D-STEM](https://hdl.handle.net/10.1557%2Fs43579-026-01009-7), *MRS Communications* (2026).
+- **265.** S Lee and **C Ophus**, [5D-STEM of energy materials: Recording real and reciprocal space dynamics via *in situ* 4D-STEM](https://hdl.handle.net/10.1557%2Fs43579-026-01009-7), *MRS Communications* (2026).
 - **264.** D Lee, S Oaks-Leaf, SB Betzler, Y Shi, S Zhou, **C Ophus**, LW Wang, M Asta, Y Xia, DT Limmer, and H Zheng, [Atomic Evolution of Hydrogen Intercalation Wave Dynamics in Palladium Nanocrystals Revealed by Liquid-Phase Transmission Electron Microscopy](https://hdl.handle.net/10.1021%2Fjacs.6c03937), *Journal of the American Chemical Society 148*, 25829 (2026).
 - **263.** P Schweizer, LM Vogl, **C Ophus**, and AM Minor, [Staging and defect-limited intercalation of FeCl{sub}`3` in graphite electrodes](https://hdl.handle.net/10.1038%2Fs41467-026-74399-w), *Nature Communications 17*, 7609 (2026).
 - **262.** M Coupin, J Chen, R Wang, A Brillot, M Kumar, Y Liu, **C Ophus**, and J Warner, [Three-Dimensional Atomic Scale Insights into Unconventional Fragmentation of Two-Dimensional ReS{sub}`2` Monolayers into Molecular Clusters](https://hdl.handle.net/10.1021%2Facsnano.6c02376), *ACS Nano 20*, 17338 (2026).
@@ -134,7 +137,7 @@ Stanford University; US Department of Energy, [Basic Energy Sciences](https://ww
 - **233.** A Scheid, Q Song, S Ribet, **C Ophus**, YE Suyolcu, DG Schlom, T Heil, and PA van Aken, [Atomic-Scale Mechanisms of Nucleation and Stabilization in CuCrO{sub}`2` and CuFeO{sub}`2` Delafossite Thin Films on Al{sub}`2`O{sub}`3`](https://hdl.handle.net/10.1002%2Fadmi.202500218), *Advanced Materials Interfaces*, e202500218 (2025).
 - **232.** C Jeong, J Lee, H Jo, K Lee, S Lee, **C Ophus**, P Ercius, E Cho, and Y Yang, [Atomic-scale 3D structural dynamics and functional degradation of Pt alloy nanocatalysts during the oxygen reduction reaction](https://hdl.handle.net/10.1038%2Fs41467-025-63448-5), *Nature Communications 16*, 8026 (2025).
 - **231.** AJ Pattison, SM Ribet, MM Noack, G Varnavides, K Park, EJ Kirkland, J Park, **C Ophus**, and P Ercius, [BEACON—automated aberration correction for scanning transmission electron microscopy using Bayesian optimization](https://hdl.handle.net/10.1038%2Fs41524-025-01766-4), *npj Computational Materials 11*, 274 (2025).
-- **230.** M Chen, KC Bustillo, YJ Lee, **C Ophus**, J Ciston, BA Abel, X Jiang, NP Balsara, and AM Minor, [In Situ 4D‐STEM Imaging of the Orientation of Lamellar Clusters in Polymer Crystallization](https://hdl.handle.net/10.1002%2Fmarc.202500450), *Macromolecular Rapid Communications*, e00450 (2025).
+- **230.** M Chen, KC Bustillo, YJ Lee, **C Ophus**, J Ciston, BA Abel, X Jiang, NP Balsara, and AM Minor, [*In Situ* 4D‐STEM Imaging of the Orientation of Lamellar Clusters in Polymer Crystallization](https://hdl.handle.net/10.1002%2Fmarc.202500450), *Macromolecular Rapid Communications*, e00450 (2025).
 - **229.** ER Kennedy, SM Ribet, IS Winter, CA Kohnert, Y Wang, KC Bustillo, **C Ophus**, and BK Derby, [Mapping strain and structural heterogeneities around bubbles in amorphous ionically conductive Bi{sub}`2`O{sub}`3`](https://hdl.handle.net/10.1016%2Fj.matdes.2025.114282), *Materials & Design*, 114282 (2025).
 - **228.** D Yang, X Zhang, R Yang, B Zou, R Huang, **C Ophus**, C Song, S Cheng, J Kim, H Xiong, X Wu, M Li, Y Wang, H Xiang, Z Ou, and X Song, [Observation of nanoparticle coalescence during core–shell metallic nanowire growth in colloids via nanoscale imaging](https://hdl.handle.net/10.1038%2Fs41467-025-60135-3), *Nature Communications 16*, 4795 (2025).
 - **227.** K Ma, PA Ferreirós, TW Pfeifer, RG Abernethy, S von Tiedemann, N Peng, G Greaves, **C Ophus**, K Sun, AH Mir, L Wang, S Huang, S Zhao, PE Hopkins, CD Hardie, and AJ Knowles, [Intermetallic dispersion-strengthened ferritic superalloys with exceptional resistance to radiation-induced hardening](https://hdl.handle.net/10.1016%2Fj.actamat.2025.121095), *Acta Materialia*, 121095 (2025).
@@ -146,7 +149,7 @@ Stanford University; US Department of Energy, [Basic Energy Sciences](https://ww
 - **221.** Zhen Sun, Yao Zhang, Zezhou Li, Zhiheng Xie, Yiheng Dai, Xuanxuan Du, Colin Ophus, and Jihan Zhou, [Strain release by 3D atomic misfit in fivefold twinned icosahedral nanoparticles with amorphization and dislocations](https://hdl.handle.net/10.1038%2Fs41467-025-56842-6), *Nature Communications 16*, 1595 (2025).
 - **220.** Y Xie, R Zhang, Y Xie, X Huang, KC Bustillo, DM Jorgens, Y Abousleiman, **C Ophus**, KL Hull, AM Minor, and P Hosemann, [π-π Stacking in Kerogen and Its Mechanical Impact](https://hdl.handle.net/10.1021%2Facsami.4c20652), *ACS Applied Materials Interfaces*, (2025).
 - **219.** S Husremović,..., **C Ophus**,..., and DK Bediako, [Tailored topotactic chemistry unlocks heterostructures of magnetic intercalation compounds](https://hdl.handle.net/10.1038%2Fs41467-025-56467-9), *Nature Communications 16*, 1208 (2025).
-- **218.** J Donohue, SH Mills, BH Savitzky, SE Zeltmann, **C Ophus**, and AM Minor, [Dynamics and structure of the B2→ B19' phase transformation in NiTi revealed through in situ 4D-STEM](https://hdl.handle.net/10.1016%2Fj.msea.2025.147951), *Materials Science and Engineering: A 926*, 147951 (2025).
+- **218.** J Donohue, SH Mills, BH Savitzky, SE Zeltmann, **C Ophus**, and AM Minor, [Dynamics and structure of the B2→ B19' phase transformation in NiTi revealed through *in situ* 4D-STEM](https://hdl.handle.net/10.1016%2Fj.msea.2025.147951), *Materials Science and Engineering: A 926*, 147951 (2025).
 - **217.** Y Tsarfati,..., **C Ophus**, AM Minor, and A Salleo, [The hierarchical structure of organic mixed ionic–electronic conductors and its evolution in water](https://hdl.handle.net/10.1038%2Fs41563-024-02016-6), *Nature Materials 24*, 101 (2025).
 
 **2024**
@@ -184,7 +187,7 @@ Stanford University; US Department of Energy, [Basic Energy Sciences](https://ww
 
 - **188.** SM Ribet, SE Zeltmann, KC Bustillo, R Dhall, P Denes, AM Minor, R dos Reis, VP Dravid, and **C Ophus**, [Design of Electrostatic Aberration Correctors for Scanning Transmission Electron Microscopy](https://hdl.handle.net/10.1093%2Fmicmic/ozad111), *Microscopy and Microanalysis 29*, 1950 (2023).
 - **187.** PM Pelz, S Griffin, S Stonemeyer, D Popple, H Devyldere, P Ercius, A Zettl, MC Scott, and **C Ophus**, [Solving complex nanostructures with ptychographic atomic electron tomography](https://hdl.handle.net/10.1038%2Fs41467-023-43634-z), *Nature Communications 14*, 7906 (2023).
-- **186.** JB Park, W Wu, JY Wu, R Karkee, TM Kucinski, KC Bustillo, MM Schneider, DA Strubbe, **C Ophus**, and MT Pettes, [Enabling Oxidation Protection and Carrier-Type Switching for Bismuth Telluride Nanoribbons via in Situ Organic Molecule Coating](https://hdl.handle.net/10.1021%2Facs.nanolett.3c02000), *Nano Letters 23*, 11395 (2023).
+- **186.** JB Park, W Wu, JY Wu, R Karkee, TM Kucinski, KC Bustillo, MM Schneider, DA Strubbe, **C Ophus**, and MT Pettes, [Enabling Oxidation Protection and Carrier-Type Switching for Bismuth Telluride Nanoribbons via *in Situ* Organic Molecule Coating](https://hdl.handle.net/10.1021%2Facs.nanolett.3c02000), *Nano Letters 23*, 11395 (2023).
 - **185.** AM Oddo, M Gao, D Weinberg, J Jin, MC Folgueras, C Song, **C Ophus**, T Mani, E Rabani, and P Yang, [Energy Funneling in a Noninteger Two-Dimensional Perovskite](https://hdl.handle.net/10.1021%2Facs.nanolett.3c03058), *Nano Letters 23*, 11469 (2023).
 - **184.** L Li, B Ouyang, Z Lun, H Huo, D Chen, Y Yue, **C Ophus**, W Tong, G Chen, G Ceder, and C Wang [Atomic-scale probing of short-range order and its impact on electrochemical properties in cation-disordered oxide cathodes](https://hdl.handle.net/10.1038%2Fs41467-023-43356-2), *Nature Communications 14*, 7448 (2023).
 - **183.** B Sari, SE Zeltmann, C Zhao, PM Pelz, A Javey, AM Minor, **C Ophus**, and MC Scott, [Analysis of strain and defects in Tellurium-WSe{sub}`2` Moiré heterostructures using scanning nanodiffraction](https://hdl.handle.net/10.1021%2Facsnano.3c04283), *ACS Nano 17*, 22326 (2023).
@@ -270,7 +273,7 @@ Stanford University; US Department of Energy, [Basic Energy Sciences](https://ww
 - **112.** A Londoño-Calderon, DJ Williams, **C Ophus**, and MT Pettes, [1D to 2D Transition in Tellurium Observed by Four-Dimensional Electron Microscopy](https://hdl.handle.net/10.1002%2Fsmll.202005447), *Small 16*, 2005447 (2020).
 - **111.** X Chen, **C Ophus**, C Song, J Ciston, S Das, Y Song, Y Chumlyakov, AM Minor, V Gavini and RD James. [Origins of the transformability of nickel-titanium shape memory alloys](https://hdl.handle.net/10.1103%2FPhysRevMaterials.4.103611), *Physical Review Materials 4*, 103611, (2020).
 - **110.** AL Clauser, R Giulian, ZD McClure, KO Sarfo, **C Ophus**, J Ciston, L Árnadóttir, and MK Santala, [Orientation and morphology of Pt nanoparticles in γ-alumina processed via ion implantation and thermal annealing](https://hdl.handle.net/10.1016%2Fj.scriptamat.2020.06.058), *Scripta Materialia 188*, 44 (2020).
-- **109.** SB Alam, J Yang, KC Bustillo, **C Ophus**, P Ercius, H Zheng, and EM Chan, [Hybrid nanocapsules for in situ TEM imaging of gas evolution reactions in confined liquids](https://hdl.handle.net/10.1039%2FD0NR05281G), *Nanoscale 12*, 18606 (2020).
+- **109.** SB Alam, J Yang, KC Bustillo, **C Ophus**, P Ercius, H Zheng, and EM Chan, [Hybrid nanocapsules for *in situ* TEM imaging of gas evolution reactions in confined liquids](https://hdl.handle.net/10.1039%2FD0NR05281G), *Nanoscale 12*, 18606 (2020).
 - **108.** M Yang, Q Li, RV Chopdekar, R Dhall, J Turner, JD Carlström, **C Ophus**, C Klewe, P Shafer, AT N’Diaye, JW Choi, G Chen, YZ Wu, C Hwang, F Wang, and ZQ Qiu, [Creation of skyrmions in van der Waals ferromagnet Fe{sub}`3`GeTe{sub}`2` on (Co/Pd){sub}`n` superlattice](https://hdl.handle.net/10.1126%2Fsciadv.abb5157) *Science Advances 6*, eabb5157 (2020).
 - **107.** E Kennedy, N Reynolds, L Rangel DaCosta, F Hellman, **C Ophus**, and MC Scott, [Tilted fluctuation electron microscopy](https://hdl.handle.net/10.1063%2F5.0015532), *Applied Physics Letters 117*, 091903 (2020).
 - **106.** VR Djokic, AD Marinkovic, RD Petrović, O Ersen, S Zafeiratos, M Mitric, **C Ophus**, VR Radmilovic, and DT Janaćkovic, [Highly Active Rutile TiO{sub}`2` Nanocrystalline Photocatalysts](https://hdl.handle.net/10.1021%2Facsami.0c03150), *ACS Applied Materials & Interfaces 29*, 33058 (2020).
@@ -285,7 +288,7 @@ Stanford University; US Department of Energy, [Basic Energy Sciences](https://ww
 
 **2019**
 
-- **97.** Y Deng, C Gammer, J Ciston, P Ercius, **C Ophus**, K Bustillo, C Song, R Zhang Di Wu, Y Du, Z Chen, H Dong, AG Khachaturyan, and AM Minor, [Functional Materials Under Stress: In Situ TEM Observations of Structural Evolution](https://hdl.handle.net/10.1002%2Fadma.201906105), *Advanced Materials*, 1906105 (2019).
+- **97.** Y Deng, C Gammer, J Ciston, P Ercius, **C Ophus**, K Bustillo, C Song, R Zhang Di Wu, Y Du, Z Chen, H Dong, AG Khachaturyan, and AM Minor, [Functional Materials Under Stress: *In Situ* TEM Observations of Structural Evolution](https://hdl.handle.net/10.1002%2Fadma.201906105), *Advanced Materials*, 1906105 (2019).
 - **96.** W Zheng, MR Hauwiller, W-I Liang, **C Ophus**, P Ercius, EM Chan, Y-H Chu, M Asta, X Du, AP Alivisatos and H Zheng, [Real time imaging of two-dimensional iron oxide spherulite nanostructure formation](https://hdl.handle.net/10.1007%2Fs12274-019-2531-4), *Nano Research 12*, 2889 (2019).
 - **95.** M Aykol,..., **C Ophus**, et al., [The Materials Research Platform: Defining the Requirements from User Stories](https://hdl.handle.net/10.1016%2Fj.matt.2019.10.024), *Matter 1*, 1433 (2019).
 - **94.** Y Deng, C Gammer, J Ciston, P Ercius, **C Ophus**, K Bustillo, C Song, R Zhang, D Wu, Y Du, Z Chen, H Dong, AG Khachaturyan, AM Minor, [Hierarchically-structured large superelastic deformation in ferroelastic-ferroelectrics](https://hdl.handle.net/10.1016%2Fj.actamat.2019.10.018), *Acta Materialia 181*, 501 (2019).
@@ -299,7 +302,7 @@ Stanford University; US Department of Energy, [Basic Energy Sciences](https://ww
 - **86.** J Lee, E Nakouzi, D Xiao, Z Wu, M Song, **C Ophus**, J Chun, and D Li, [Interplay between Short‐and Long‐Ranged Forces Leading to the Formation of Ag Nanoparticle Superlattice](https://hdl.handle.net/10.1002%2Fsmll.201901966), *Small*, 1901966 (2019)
 - **85.** Y Wang, X Peng, A Abelson, P Xiao, C Qian, L Yu, **C Ophus**, P Ercius, L-W Wang, M Law, and H Zheng, [Dynamic deformability of individual PbSe nanocrystals during superlattice phase transitions](https://hdl.handle.net/10.1126%2Fsciadv.aaw5623), *Science Advances 7*, eaaw5623 (2019).
 - **84.** O Panova*, **C Ophus***, CJ Takacs, KC Bustillo, L Balhorn, A Salleo, N Balsara, and AM Minor, [Diffraction imaging of nanocrystalline structures in organic semiconductor molecular thin films](https://hdl.handle.net/10.1038%2Fs41563-019-0387-3), *Nature Materials 18*, 860 (2019).
-- **83.** TC Pekin, Jun Ding, C Gammer, B Ozdol, **C Ophus**, M Asta, RO Ritchie, and AM Minor, [Direct measurement of nanostructural change during in situ deformation of a bulk metallic glass](https://hdl.handle.net/10.1038%2Fs41467-019-10416-5), *Nature Communications 10*, 2445 (2019).
+- **83.** TC Pekin, Jun Ding, C Gammer, B Ozdol, **C Ophus**, M Asta, RO Ritchie, and AM Minor, [Direct measurement of nanostructural change during *in situ* deformation of a bulk metallic glass](https://hdl.handle.net/10.1038%2Fs41467-019-10416-5), *Nature Communications 10*, 2445 (2019).
 - **82.** S Das, YL Tang, Z Hong, MAP Gonçalves, MR McCarter, C Klewe, KX Nguyen, F Gómez-Ortiz, P Shafer, E Arenholz, VA Stoica, S-L Hsu, B Wang, **C Ophus**, JF Liu, CT Nelson, S Saremi, B Prasad, AB Mei, DG Schlom, J Íñiguez, P García-Fernández, DA Muller, LQ Chen, J Junquera, LW Martin, and R Ramesh [Observation of room-temperature polar skyrmions](https://hdl.handle.net/10.1038%2Fs41586-019-1092-8), *Nature 568*, 368 (2019).
 - **81.** S Fang, Y Wen, CS Allen, **C Ophus**, GGD Han, AI Kirkland, E Kaxiras, and JH Warner, [Atomic electrostatic maps of 1D channels in 2D semiconductors using 4D scanning transmission electron microscopy](https://hdl.handle.net/10.1038%2Fs41467-019-08904-9), *Nature Communications 10*, 1127 (2019).
 - **80.** H Ji, A Urban, DA Kitchaev, D-H Kwon, N Artrith, **C Ophus**, W Huang, Z Cai, T Shi, JC Kim, H Kim, and G Ceder, [Hidden structural and chemical order controls lithium transport in cation-disordered oxides for rechargeable batteries](https://hdl.handle.net/10.1038%2Fs41467-019-08490-w), *Nature Communications 10*, 592 (2019).
@@ -313,19 +316,19 @@ Stanford University; US Department of Energy, [Basic Energy Sciences](https://ww
 - **75.** NJ Peter, T Frolov, MJ Duarte, R Hadian, **C Ophus**, C Kirchlechner, CH Liebscher, and G Dehm, [Segregation-Induced Nanofaceting Transition at an Asymmetric Tilt Grain Boundary in Copper](https://hdl.handle.net/10.1103%2FPhysRevLett.121.255502), *Physical Review Letters 121*, 255502 (2018).
 - **74.** A Stevens, H Yang, W Hao, L Jones, **C Ophus**, PD Nellist, and ND Browning, [Subsampled STEM-ptychography](https://hdl.handle.net/10.1063%2F1.5040496), *Applied Physics Letters 113*, 033104 (2018).
 - **73.** X Jiang, DR Greer, J Kundu, **C Ophus**, AM Minor, D Prendergast, RN Zuckermann, NP Balsara, and KH Downing, [Imaging Unstained Synthetic Polymer Crystals and Defects on Atomic Length Scales Using Cryogenic Electron Microscopy](https://hdl.handle.net/10.1021%2Facs.macromol.8b01508), *Macromolecules 51*, 7794 (2018).
-- **72.** MR Hauwiller, X Zhang, W-I Liang, C-H Chiu, Q Zhang, W Zheng, **C Ophus**, EM Chan, C Czarnik, M Pan, FM Ross, W-W Wu, Y-H Chu, M Asta, PW Voorhees, AP Alivisatos, and H Zheng, [Dynamics of Nanoscale Dendrite Formation in Solution Growth Revealed Through in Situ Liquid Cell Electron Microscopy](https://hdl.handle.net/10.1021%2Facs.nanolett.8b02819), *Nanoletters 18*, 6427 (2018).
+- **72.** MR Hauwiller, X Zhang, W-I Liang, C-H Chiu, Q Zhang, W Zheng, **C Ophus**, EM Chan, C Czarnik, M Pan, FM Ross, W-W Wu, Y-H Chu, M Asta, PW Voorhees, AP Alivisatos, and H Zheng, [Dynamics of Nanoscale Dendrite Formation in Solution Growth Revealed Through *in Situ* Liquid Cell Electron Microscopy](https://hdl.handle.net/10.1021%2Facs.nanolett.8b02819), *Nanoletters 18*, 6427 (2018).
 - **71.** FS Yasin, TR Harvey, JJ Chess, JS Pierce, **C Ophus**, P Ercius, and BJ McMorran, [Probing Light Atoms at Subnanometer Resolution: Realization of Scanning Transmission Electron Microscope Holography](https://hdl.handle.net/10.1021%2Facs.nanolett.8b03166), *Nanoletters 18*, 7118 (2018).
 - **70.** AK Shukla, QM Ramasse, **C Ophus**, DM Kepaptsoglou, FS Hage, C Gammer, C Bowling, PAH Gallegos, and S Venkatachala, [Effect of composition on the structure of lithium- and manganese-rich transition metal oxides](https://hdl.handle.net/10.1039%2FC7EE02443F), *Energy & Environmental Science 11*, 830 (2018).
 - **69.** Y Zhu, **C Ophus**, MB Toloczkoa, and DJ Edwards, [Towards bend-contour-free dislocation imaging via diffraction contrast STEM](https://hdl.handle.net/10.1016%2Fj.ultramic.2018.06.001), *Ultramicroscopy 192*, 12 (2018).
 - **68.** R Streubel, CH Lambert, N Kent, P Ercius, AT N'Diaye, **C Ophus**, S Salahuddin, and P Fischer, [Experimental Evidence of Chiral Ferrimagnetism in Amorphous GdCo Films](https://hdl.handle.net/10.1002%2Fadma.201800199), *Advanced Materials 30*, 1800199 (2018).
-- **67.** C Gammer, **C Ophus**, TC Pekin, J Eckert, and AM Minor, [Local nanoscale strain mapping of a metallic glass during in situ testing](https://hdl.handle.net/10.1063%2F1.5025686), *Applied Physics Letters 112*, 171905 (2018).
+- **67.** C Gammer, **C Ophus**, TC Pekin, J Eckert, and AM Minor, [Local nanoscale strain mapping of a metallic glass during *in situ* testing](https://hdl.handle.net/10.1063%2F1.5025686), *Applied Physics Letters 112*, 171905 (2018).
 - **66.** RP Sankaran, VB Ozdol, **C Ophus**, J Kacher, C Gammer, S Govindjee, AM Minor, and JW Morris Jr, [Multiscale analysis of nanoindentation-induced defect structures in gum metal](https://hdl.handle.net/10.1016%2Fj.actamat.2018.03.048), *Acta Materialia 151*, 334 (2018).
 - **65.** R dos Reis, H Yang, **C Ophus**, P Ercius, G Bizarri, D Perrodin, T Shalapska, E Bourret, J Ciston, and U Dahmen [Determination of the structural phase and octahedral rotation angle in halide perovskites](https://hdl.handle.net/10.1063%2F1.5017537), *Applied Physics Letters 112*, 071901 (2018).
 
 **2017**
 
 - **64.** A Pryor, **C Ophus**, and J Miao, [A streaming multi-GPU implementation of image simulation algorithms for scanning transmission electron microscopy](https://hdl.handle.net/10.1186%2Fs40679-017-0048-z), *Advanced Structural and Chemical Imaging 3*, 15 (2017).
-- **63.** TC Pekin, C Gammer, J Ciston, **C Ophus**, and AM Minor, [In situ nanobeam electron diffraction strain mapping of planar slip in stainless steel](https://hdl.handle.net/10.1016%2Fj.scriptamat.2017.11.005), *Scripta Materialia 146*, 87 (2017).
+- **63.** TC Pekin, C Gammer, J Ciston, **C Ophus**, and AM Minor, [*In situ* nanobeam electron diffraction strain mapping of planar slip in stainless steel](https://hdl.handle.net/10.1016%2Fj.scriptamat.2017.11.005), *Scripta Materialia 146*, 87 (2017).
 - **62.** **C Ophus**, [A fast image simulation algorithm for scanning transmission electron microscopy](https://hdl.handle.net/10.1186%2Fs40679-017-0046-1), *Advanced Structural and Chemical Imaging 3*, 13 (2017).
 - **61.** Y Zhu, PV Sushko, D Melzer, Daniel and E Jensen, L Kovarik, **C Ophus**, M Sanchez-Sanchez, JA Lercher, and ND Browning, [Formation of Oxygen Radical Sites on MoVNbTeOx by Cooperative Electron Redistribution](https://hdl.handle.net/10.1021%2Fjacs.7b05240), *Journal of the American Chemical Society 139*, 12342 (2017).
 - **60.** A Yan, CS Ong, DY Qiu, **C Ophus**, J Ciston, C Merino, SG Louie, and A Zettl, [Dynamics of Symmetry-Breaking Stacking Boundaries in Bilayer MoS{sub}`2`](https://hdl.handle.net/10.1021%2Facs.jpcc.7b08398), *The Journal of Physical Chemistry C 121*, 22559 (2017).
@@ -432,38 +435,38 @@ Stanford University; US Department of Energy, [Basic Energy Sciences](https://ww
 
 | Date | Talk |
 |:--|:--|
-| December | Invited speaker, Digital Twin for CryoET Workshop, Biohub, Redwood City, CA, USA |
-| December | Invited speaker, 2026 Nanoscale Imaging Symposium (NIS), Rice University, Houston, TX, USA |
-| October | Invited speaker, Duke-ORNL Workshop on Advanced Microscopy and Data-Driven Materials Science, Duke University, Durham, NC, USA |
-| September | Invited speaker, Diamond Light Source, Didcot, UK |
-| September | Invited speaker and symposium co-organizer, “Diffraction and 4D-STEM: Advances in Experimentation, Analysis, and Interpretation,” 21st International Microscopy Congress (IMC21), Liverpool, UK |
+| December 14–16 | Invited speaker, Digital Twin for CryoET Workshop, Biohub, Redwood City, CA, USA |
+| December 11 | Invited speaker, 2026 Nanoscale Imaging Symposium (NIS), Rice University, Houston, TX, USA |
+| October 11–13 | Invited speaker, Duke-ORNL Workshop on Advanced Microscopy and Data-Driven Materials Science, Duke University, Durham, NC, USA |
+| September 11 | Invited speaker, Diamond Light Source, Didcot, UK |
+| September 2 | Invited speaker and symposium co-organizer, “Diffraction and 4D-STEM: Advances in Experimentation, Analysis, and Interpretation,” 21st International Microscopy Congress (IMC21), Liverpool, UK |
 | August | Invited speaker, IUCr 2026 Congress, and lecturer, IUCr Satellite School on Crystallography, Calgary, Alberta, Canada |
 | August | Invited speaker, Microscopy and Microanalysis 2026, Milwaukee, WI, USA |
-| July | Invited speaker, IEEE International Conference on Computational Photography (ICCP 2026), Princeton, NJ, USA |
-| June | Invited lecturer (remote), Summer School on Machine Learning for Electron Microscopy, University of Tennessee, Knoxville, TN, USA |
-| April | Invited speaker, 2026 MRS Spring Meeting, Honolulu, HI, USA |
-| April | Invited speaker, ACerS Spring Meeting 2026, Bellevue, WA, USA |
-| January | Lecturer, Winter School on High Resolution Electron Microscopy, Arizona State University, Tempe, AZ, USA |
+| July 12–15 | Invited speaker, IEEE International Conference on Computational Photography (ICCP 2026), Princeton, NJ, USA |
+| June 23 | Invited lecturer (remote), Summer School on Machine Learning for Electron Microscopy, University of Tennessee, Knoxville, TN, USA |
+| April 27 | Invited speaker, 2026 MRS Spring Meeting, Honolulu, HI, USA |
+| April 15–16 | Invited speaker, ACerS Spring Meeting 2026, Bellevue, WA, USA |
+| January 11–16 | Lecturer, Winter School on High Resolution Electron Microscopy, Arizona State University, Tempe, AZ, USA |
 
 **2025**
 
 | Date | Talk |
 |:--|:--|
-| December | Invited speaker (remote), 3rd China 4D-STEM Forum |
-| December | Invited speaker, The 6th International Symposium on Advanced Microscopy and Spectroscopy (ISAMS-6), Irvine, CA, USA |
-| November | Department seminar speaker, Institute of Materials Science & Engineering, Washington University, St. Louis, MO, USA |
-| October | Department seminar speaker, Department of Materials Science and Engineering, University of Utah, Salt Lake City, UT, USA |
-| September | Invited speaker and workshop organizer, Ptycho-Developer 2025 workshop, SSRL/LCLS Users' Meeting, SLAC National Accelerator Laboratory, Menlo Park, CA, USA |
-| September | Invited speaker, 4D-STEM Workshop at the University of Leeds, Leeds, UK |
-| August | Invited speaker, Alabama Materials Institute workshop for launch of Spectra Ultra, Tuscaloosa, AL, USA |
-| July | Invited speaker, ACEM symposium “Bridging Electron Microscopy in Life Sciences and Material Sciences: Common Challenges and Opportunities,” Berlin, Germany |
-| July | Microscopy and Microanalysis 2025, 4 invited talks and 1 all-day summer short course, Salt Lake City, UT, USA |
+| December 10 | Invited speaker (remote), 3rd China 4D-STEM Forum |
+| December 7–10 | Invited speaker, The 6th International Symposium on Advanced Microscopy and Spectroscopy (ISAMS-6), Irvine, CA, USA |
+| November 2–4 | Department seminar speaker, Institute of Materials Science & Engineering, Washington University, St. Louis, MO, USA |
+| October 21–22 | Department seminar speaker, Department of Materials Science and Engineering, University of Utah, Salt Lake City, UT, USA |
+| September 24 | Invited speaker and workshop organizer, Ptycho-Developer 2025 workshop, SSRL/LCLS Users' Meeting, SLAC National Accelerator Laboratory, Menlo Park, CA, USA |
+| September 16–17 | Invited speaker, 4D-STEM Workshop at the University of Leeds, Leeds, UK |
+| August 13 | Invited speaker, Alabama Materials Institute workshop for launch of Spectra Ultra, Tuscaloosa, AL, USA |
+| July 27–31 | Microscopy and Microanalysis 2025, 4 invited talks and 1 all-day summer short course, Salt Lake City, UT, USA |
+| July 21–24 | Invited speaker, ACEM symposium “Bridging Electron Microscopy in Life Sciences and Material Sciences: Common Challenges and Opportunities,” Berlin, Germany |
 | June | Invited speaker and workshop instructor, CCEM summer school, Hamilton, Ontario, Canada |
 | June | Invited speaker, Canadian Centre for Electron Microscopy (CCEM) Spectra Ultra grand opening workshop, Hamilton, Ontario, Canada |
-| May | Invited speaker, Continuous Science Foundation workshop, Banff, Alberta, Canada |
-| April | Invited tutorial speaker, MRS tutorial: 4D-STEM analysis of materials in situ / in operando, Seattle, WA, USA |
-| April | Invited speaker, Minnesota Microscopy Society conference, Chaska, MN, USA |
-| March | Invited seminar speaker, University of California, Berkeley, CA, USA |
+| May 27–29 | Invited speaker, Continuous Science Foundation workshop, Banff, Alberta, Canada |
+| April 7 | Invited tutorial speaker, MRS tutorial: 4D-STEM analysis of materials *in situ* / in operando, Seattle, WA, USA |
+| April 25 | Invited speaker, Minnesota Microscopy Society conference, Chaska, MN, USA |
+| March 21 | Invited seminar speaker, University of California, Berkeley, CA, USA |
 
 **2024**
 
@@ -480,135 +483,134 @@ Stanford University; US Department of Energy, [Basic Energy Sciences](https://ww
 | July 29 | Invited speaker, Microscopy and Microanalysis 2024, USA; also ran Elemental Microscopy tutorial sessions and taught a data analysis workshop |
 | June 10 | Invited speaker, Enhanced Data Generated by Electrons (EDGE) 2024, Canada |
 | June 4 | Invited speaker (remote), imec, Leuven, Belgium |
-| May | Department seminar speaker, Materials Science and Monash Centre for Electron Microscopy, Monash University, Australia |
-| May | Invited seminar speaker (remote), Physics of Nanostructured Materials group, University of Vienna, Austria |
-| April | Invited speaker, International Conference on Frontiers of Characterization and Metrology for Nanoelectronics (FCMN), Monterey Bay, USA |
-| March | Invited seminar speaker (remote), py4DSTEM seminar, Toyota Motor Corporation, Japan |
-| January | Lecturer and Lab instructor, Microscopy demonstration, ASU HREM Winter School, Arizona, USA |
+| May 14 | Department seminar speaker, Materials Science and Monash Centre for Electron Microscopy, Monash University, Australia |
+| May 29 | Invited seminar speaker (remote), Physics of Nanostructured Materials group, University of Vienna, Austria |
+| April 16 | Invited speaker, International Conference on Frontiers of Characterization and Metrology for Nanoelectronics (FCMN), Monterey Bay, USA |
+| March 25 | Invited seminar speaker (remote), py4DSTEM seminar, Toyota Motor Corporation, Japan |
+| January 8–12 | Lecturer and Lab instructor, Microscopy demonstration, ASU HREM Winter School, Arizona, USA |
 
 **2023**
 
 | Date | Talk |
 |:--|:--|
-| November | Invited speaker, 2 talks and tutorial, 2023 MRS Fall Meeting, Boston, MA, USA |
-| October | Department seminar speaker, Department of Materials Science and Engineering, University of California, Berkeley, CA, USA |
-| September | Invited speaker, IMC20 pre-congress workshop, Busan, South Korea |
-| September | Invited speaker, Los Alamos National Laboratory, Los Alamos, NM, USA |
-| August | Invited speaker, IUCr 2023 Congress, Melbourne, Australia |
-| August | Invited speaker, crystallography workshop, Monash University, Melbourne, Australia |
-| July | Invited speaker, Microscopy and Microanalysis 2023, Minneapolis, MN, USA |
-| July | Invited speaker, ACA 2023 Transactions Session, Baltimore, MD, USA |
-| June | Invited speaker, IAMNano 2023, Matsue, Japan |
-| June | Invited speaker, ICMAT, Singapore |
-| June | Invited speaker, AI in Scattering Workshop, Maryland, USA |
-| June | Invited keynote speaker, IUMAS, Banff, Canada |
-| May | Plenary speaker, ISM2023, Jerusalem, Israel |
-| May | Department seminar, and associated py4DSTEM workshop instructor at both Weismann Institute and Technion Rehovot and Haifa, Israel |
+| November 26–30 | Invited speaker, 2 talks and tutorial, 2023 MRS Fall Meeting, Boston, MA, USA |
+| October 19 | Department seminar speaker, Department of Materials Science and Engineering, University of California, Berkeley, CA, USA |
+| September 10 | Invited speaker, IMC20 pre-congress workshop, Busan, South Korea |
+| September 4–5 | Invited speaker, Los Alamos National Laboratory, Los Alamos, NM, USA |
+| August 25 | Invited speaker, IUCr 2023 Congress, Melbourne, Australia |
+| August 19–21 | Invited speaker, crystallography workshop, Monash University, Melbourne, Australia |
+| July 23–27 | Invited speaker, Microscopy and Microanalysis 2023, Minneapolis, MN, USA |
+| July 8 | Invited speaker, ACA 2023 Transactions Session, Baltimore, MD, USA |
+| June 28 | Invited speaker, IAMNano 2023, Matsue, Japan |
+| June 27 | Invited speaker, ICMAT, Singapore |
+| June 22 | Invited speaker, AI in Scattering Workshop, Maryland, USA |
+| June 11–16 | Invited keynote speaker, IUMAS, Banff, Canada |
+| May 22–23 | Plenary speaker, ISM2023, Jerusalem, Israel |
+| May 21–24 | Department seminar, and associated py4DSTEM workshop instructor at both Weismann Institute and Technion Rehovot and Haifa, Israel |
 | April | Workshop instructor, py4DSTEM workshop “Guidelines for Performing 4D-STEM Characterization,” Imperial College London, UK |
-| April | Invited speaker, APS workshop |
-| February | Invited speaker, Microscopy Conference 2023, Darmstadt, Germany |
-| January | Lecturer and workshop instructor, 2023 Arizona Winter School on HREM, Tempe, AZ, USA |
+| April 20 | Invited speaker, APS workshop |
+| March 1 | Invited speaker, Microscopy Conference 2023, Darmstadt, Germany |
+| January 9–13 | Lecturer and workshop instructor, 2023 Arizona Winter School on HREM, Tempe, AZ, USA |
 
 **2022**
 
 | Date | Talk |
 |:--|:--|
-| November | Invited speaker, 2022 MRS Fall Meeting, Boston, MA, USA |
-| November | Invited speaker, Co-Design for Materials Discovery, Reliability, & Extreme Environments, Sandia National Laboratories, Virtual Workshop |
-| October | Invited speaker and panelist, Institute for Pure & Applied Mathematics, Workshop II: Mathematical Advances for Multi-Dimensional Microscopy, Los Angeles, CA USA |
-| October | Invited speaker, John Spence Memorial Symposium, Tempe, AZ, USA |
-| October | Invited speaker for Electron Microscopy-X International Symposium, Stanford University, Sanford, CA, USA |
-| October | Invited speaker for Chemical Dynamics Initiative, Pacific National Northwest Laboratory, Richland, WA, USA |
-| August | Invited speaker and panelist, Solid State Studies in Ceramics, Gordon Research Symposium, South Hadley, MA, USA |
-| August | Organized Sunday short course for 4D-STEM, two invited talks, Microscopy and Microanalysis (M&M) International Conference, Portland, OR, USA |
+| November 29 | Invited speaker, 2022 MRS Fall Meeting, Boston, MA, USA |
+| November 16 | Invited speaker, Co-Design for Materials Discovery, Reliability, & Extreme Environments, Sandia National Laboratories, Virtual Workshop |
+| October 24 | Invited speaker and panelist, Institute for Pure & Applied Mathematics, Workshop II: Mathematical Advances for Multi-Dimensional Microscopy, Los Angeles, CA USA |
+| October 10–14 | Invited speaker, John Spence Memorial Symposium, Tempe, AZ, USA |
+| October 10 | Invited speaker for Electron Microscopy-X International Symposium, Stanford University, Sanford, CA, USA |
+| October 21 | Invited speaker for Chemical Dynamics Initiative, Pacific National Northwest Laboratory, Richland, WA, USA |
+| August 6 | Invited speaker and panelist, Solid State Studies in Ceramics, Gordon Research Symposium, South Hadley, MA, USA |
+| July 31–August 2 | Organized Sunday short course for 4D-STEM, two invited talks, Microscopy and Microanalysis (M&M) International Conference, Portland, OR, USA |
 
 **2021**
 
 | Date | Talk |
 |:--|:--|
-| August | Organized Sunday short course, speaker, invited FIG speaker, Microscopy and Microanalysis (M&M) International Conference, Virtual Conference |
-| June | Organizer and speaker, Open source analysis of TEM data, NordTEMHub Digital Workshop 2021 |
-| March | Invited tutorial speaker, American Physical Society (APS) March Meeting |
-| March | Invited speaker, The Minerals, Metals & Materials Society (TMS) Spring Meeting |
+| August 1 | Organized Sunday short course, speaker, invited FIG speaker, Microscopy and Microanalysis (M&M) International Conference, Virtual Conference |
+| June 21–23 | Organizer and speaker, Open source analysis of TEM data, NordTEMHub Digital Workshop 2021 |
+| March 14 | Invited tutorial speaker, American Physical Society (APS) March Meeting |
+| March 16 | Invited speaker, The Minerals, Metals & Materials Society (TMS) Spring Meeting |
 
 **2020**
 
 | Date | Talk |
 |:--|:--|
-| April | Invited speaker, Materials Research Society (MRS) Spring Meeting, Phoenix, AZ, USA |
-| February | Invited speaker, 26th Australian Conference on Microscopy and Microanalysis (ACMM), Canberra, Australia |
+| February 18 | Invited speaker, 26th Australian Conference on Microscopy and Microanalysis (ACMM), Canberra, Australia |
 
 **2019**
 
 | Date | Talk |
 |:--|:--|
-| October | Invited speaker, IAMNano 2019, Dusseldorf, Germany |
-| August | Invited speaker for 2 talks, Microscopy and Microanalysis (M&M) International Conference, Portland, OR, USA |
-| June | Invited speaker, Department Seminar, Oak Ridge National Lab, Tennessee, USA |
-| April | Invited speaker, Department Seminar, Monash, Victoria, Australia |
+| October 27 | Invited speaker, IAMNano 2019, Dusseldorf, Germany |
+| August 5–7 | Invited speaker for 2 talks, Microscopy and Microanalysis (M&M) International Conference, Portland, OR, USA |
+| June 7–11 | Invited speaker, Department Seminar, Oak Ridge National Lab, Tennessee, USA |
+| May 1 | Invited speaker, Department Seminar, Monash, Victoria, Australia |
 
 **2018**
 
 | Date | Talk |
 |:--|:--|
-| November | Invited speaker, Frontiers in Quantum control of Freespace Electrons, Sausalito, CA, USA |
-| October | Invited speaker, IAMNano 2018 Conference, Hamburg, Germany |
-| October | Invited speaker, NexTEM Workshop, Richland, WA, USA |
-| August | Invited speaker, Microscope Dedication Symposium, Philadelphia, PA, USA |
-| August | Invited speaker for 3 talks, Microscopy and Microanalysis (M&M) International Conference, Baltimore, MD, USA |
+| November 28–30 | Invited speaker, Frontiers in Quantum control of Freespace Electrons, Sausalito, CA, USA |
+| October 13–17 | Invited speaker, IAMNano 2018 Conference, Hamburg, Germany |
+| October 8–10 | Invited speaker, NexTEM Workshop, Richland, WA, USA |
+| August 10 | Invited speaker, Microscope Dedication Symposium, Philadelphia, PA, USA |
+| August 6–9 | Invited speaker for 3 talks, Microscopy and Microanalysis (M&M) International Conference, Baltimore, MD, USA |
 | July | Invited speaker, Special Seminar at Google Deepmind, London, United Kingdom |
-| July | Invited speaker, Department Seminar at ePSIC, Diamond Light Source, Harwell, United Kingdom |
-| June | Invited speaker, taught simulation class, SuperSTEM Summer School, Daresbury, United Kingdom |
-| June | Invited speaker, D-ITEM Workshop, Telluride, Co, USA |
+| July 9 | Invited speaker, Department Seminar at ePSIC, Diamond Light Source, Harwell, United Kingdom |
+| June 29 | Invited speaker, taught simulation class, SuperSTEM Summer School, Daresbury, United Kingdom |
+| June 17–21 | Invited speaker, D-ITEM Workshop, Telluride, Co, USA |
 
 **2017**
 
 | Date | Talk |
 |:--|:--|
-| October | Invited speaker, Frontiers of Electron Tomography, Berkeley, CA, USA |
-| October | Invited speaker, BIRS-CMO conference on Mathematical Advances in Electron Microscopy, Oaxaca, Mexico |
-| August | Invited speaker, Computational methods for large scale scanning transmission electron microscopy (STEM) experiments and simulations, Microscopy and Microanalysis 2017, Columbus, OH, USA |
-| May | Invited speaker, Advanced Structural and Chemical Imaging Workshop, Eugene, OR, USA |
+| October 24 | Invited speaker, Frontiers of Electron Tomography, Berkeley, CA, USA |
+| October 18 | Invited speaker, BIRS-CMO conference on Mathematical Advances in Electron Microscopy, Oaxaca, Mexico |
+| August 6–10 | Invited speaker, Computational methods for large scale scanning transmission electron microscopy (STEM) experiments and simulations, Microscopy and Microanalysis 2017, St. Louis, MO, USA |
+| May 22 | Invited speaker, Advanced Structural and Chemical Imaging Workshop, Eugene, OR, USA |
 
 **2016**
 
 | Date | Talk |
 |:--|:--|
-| August | Invited speaker, Phase contrast imaging of weakly-scattering samples with matched illumination and detector interferometry – scanning transmission electron microscopy (MIDI-STEM), Microscopy and Microanalysis 2016, Columbus, OH, USA |
+| July 26 | Invited speaker, Phase contrast imaging of weakly-scattering samples with matched illumination and detector interferometry – scanning transmission electron microscopy (MIDI-STEM), Microscopy and Microanalysis 2016, Columbus, OH, USA |
 
 **2015**
 
 | Date | Talk |
 |:--|:--|
-| August | Invited speaker, Modeling and measuring the structure of all graphene grain boundaries, Microscopy and Microanalysis 2015, Portland, OR, USA |
-| June | Speaker, Direct Observation of Step Nucleation and Motion in Faceted Grain Boundaries at Atomic Resolution, Solid-Solid Phase Transformations in Inorganic Materials 2015, Whistler, BC, Canada |
+| August 5 | Invited speaker, Modeling and measuring the structure of all graphene grain boundaries, Microscopy and Microanalysis 2015, Portland, OR, USA |
+| June 29 | Speaker, Direct Observation of Step Nucleation and Motion in Faceted Grain Boundaries at Atomic Resolution, Solid-Solid Phase Transformations in Inorganic Materials 2015, Whistler, BC, Canada |
 
 **2014**
 
 | Date | Talk |
 |:--|:--|
-| August | Invited speaker, Extracting Local Crystallographic Structure Using 4D-STEM Datasets, 23rd Congress of the International Union of Crystallography, Montreal, QC, Canada |
+| August 12 | Invited speaker, Extracting Local Crystallographic Structure Using 4D-STEM Datasets, 23rd Congress of the International Union of Crystallography, Montreal, QC, Canada |
 
 **2013**
 
 | Date | Talk |
 |:--|:--|
-| September | Invited speaker, Predicting and measuring the structure of materials on the nanoscale, 15th Annular YUCOMAT 2013, Herceg Novi, Belgrade |
-| August | Speaker, Automated and Objective Numerical Aberration Correction of HRTEM Complex Exit Waves of Crystal Lattices, Microscopy and Microanalysis 2013, Indiana, IN, USA |
-| August | Speaker, Quantitative Reconstruction and Analysis of HRTEM Complex Exit Waves using Inline Holography, Microscopy and Microanalysis 2013, Indiana, IN, USA |
+| September 3 | Invited speaker, Predicting and measuring the structure of materials on the nanoscale, 15th Annular YUCOMAT 2013, Herceg Novi, Belgrade |
+| August 6–7 | Speaker, Automated and Objective Numerical Aberration Correction of HRTEM Complex Exit Waves of Crystal Lattices, Microscopy and Microanalysis 2013, Indiana, IN, USA |
+| August 6–7 | Speaker, Quantitative Reconstruction and Analysis of HRTEM Complex Exit Waves using Inline Holography, Microscopy and Microanalysis 2013, Indiana, IN, USA |
 
 **2012**
 
 | Date | Talk |
 |:--|:--|
-| August | Speaker, Modeling and measuring the strain state of decahedral nanoparticles, The 15th European Microscopy Congress 2012, Manchester Central, United Kingdom |
+| September | Speaker, Modeling and measuring the strain state of decahedral nanoparticles, The 15th European Microscopy Congress 2012, Manchester Central, United Kingdom |
 
 **2011**
 
 | Date | Talk |
 |:--|:--|
-| August | Speaker, Quantitative composition measurements of atomic columns using STEM; application to L1{sub}`2` precipitates, Microscopy and Microanalysis 2011, Nashville, TN, USA |
-| March | Speaker, Combined experimental and theoretical studies of core-shell nanostructures in Al-Sc-Li alloys, American Physical Society March Meeting, Dallas, TX, USA |
+| August 9 | Speaker, Quantitative composition measurements of atomic columns using STEM; application to L1{sub}`2` precipitates, Microscopy and Microanalysis 2011, Nashville, TN, USA |
+| March 21–25 | Speaker, Combined experimental and theoretical studies of core-shell nanostructures in Al-Sc-Li alloys, American Physical Society March Meeting, Dallas, TX, USA |
 
 **2007**
 
