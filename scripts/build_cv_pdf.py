@@ -181,7 +181,7 @@ def dated_rows(entries):
         body = "#linebreak()".join(md(l) for l in lines)
         if bullets:
             body += "#v(0.2em)" + "".join(
-                '#block(above: 0.35em, below: 0em, inset: (left: 0.9em))[#place(dx: -0.8em)[#text(fill: muted)[•]]%s]' % md(b)
+                '#block(above: 0.72em, below: 0em, inset: (left: 0.9em))[#place(dx: -0.8em)[#text(fill: muted)[•]]%s]' % md(b)
                 for b in bullets)
         rows.append("([%s], [%s])" % (esc(date).replace(" ", "~"), body))
     return "#dated(%s)\n" % ",\n  ".join(rows)
