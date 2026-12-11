@@ -223,8 +223,8 @@ def build(d):
   [
     #set text(font: sans, size: 8.6pt, fill: muted)
     #set par(leading: 0.5em)
-    #link("mailto:cophus@stanford.edu")[cophus\@stanford.edu] \
     #link("https://colab.stanford.edu/")[colab.stanford.edu] \
+    #link("mailto:cophus@stanford.edu")[cophus\@stanford.edu] \
     #link("https://scholar.google.com/citations?user=h5MPYJAAAAAJ")[Google Scholar] #text(fill: rule-c)[ | ]
     #link("https://orcid.org/0000-0003-2348-8558")[ORCID] #text(fill: rule-c)[ | ]
     #link("https://github.com/cophus")[GitHub]
