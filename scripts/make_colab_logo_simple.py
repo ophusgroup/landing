@@ -24,6 +24,7 @@ STROKE = 64                              # stroke width of "L" in the source
 # each letter (K rows from centre to stroke): the stroke reads as one line of large dots.
 hy = (half - STROKE / 2) / K
 hx = 2 * hy / np.sqrt(3)
+GROW = 0.35 * hy                         # glyphs pushed outward: outer spots brighter, inner dimmer
 BLUR = 0.22 * hx                         # blur of the glyphs before sampling
 OPEN = 48                                # C opening, degrees either side of the right
 CENTRE = 0.8                             # relative strength of the O's centre spot
@@ -37,7 +38,7 @@ W = 1500 + dx
 
 # glyph intensity map (1 = ink), on a pixel grid
 yy, xx = np.mgrid[0:H, 0:W].astype(float)
-def annulus(c): d = np.hypot(xx - c[0], yy - c[1]); return (d <= half) & (d >= half - STROKE)
+def annulus(c): d = np.hypot(xx - c[0], yy - c[1]); return (d <= half + GROW) & (d >= half + GROW - STROKE)
 th1 = np.degrees(np.abs(np.arctan2(yy - cy, xx - c1[0])))
 C = annulus(c1) & (th1 > OPEN)
 O = annulus(c2)
