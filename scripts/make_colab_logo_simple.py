@@ -22,6 +22,8 @@ half = (bot - top) / 2
 R, sig_r = 0.70 * half, 0.17 * half      # ring radius and width
 sig_c = 0.13 * half                      # centre spot of the O
 r_max, r_min = 0.44 * hx, 0.10 * hx      # spot radii
+r_small = 0.17 * hx                      # faint spots
+E_BIG, E_ZERO = 0.45, 0.06               # intensity thresholds for big spots and for no spot
 n_c = int(round(2 * half / hx))          # C centre sits n_c lattice spacings left of the O centre
 c2 = (23 + half + n_c * hx, cy)
 c1 = (c2[0] - n_c * hx, cy)
@@ -39,11 +41,15 @@ for j in range(-12, 13):
         if y - r_min < top - 1 or y + r_min > bot + 1 or min(d1, d2) > half:
             continue
         th = abs(np.arctan2(y - cy, x - c1[0]))          # 0 = right side of the C
-        open_c = np.clip((th - np.deg2rad(35)) / np.deg2rad(30), 0, 1)
+        open_c = np.clip((th - np.deg2rad(50)) / np.deg2rad(20), 0, 1)
         e = max(ring(d1) * open_c if d1 <= half else 0,
                 ring(d2) if d2 <= half else 0,
                 np.exp(-d2 ** 2 / (2 * sig_c ** 2)))
-        rad = min(r_min + (r_max - r_min) * e, top - 0 + 1e9)
+        # Two spot sizes, so the faint spots inside and outside each ring match;
+        # spots whose intensity drops to ~zero are left out.
+        if e < E_ZERO:
+            continue
+        rad = r_max * min(1, 0.55 + 0.45 * e) if e >= E_BIG else r_small
         rad = min(rad, y - top + 1, bot + 1 - y)        # keep spots inside the letter height
         d.ellipse([(x - rad) * S, (y - rad) * S, (x + rad) * S, (y + rad) * S], fill=255)
 
