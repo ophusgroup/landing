@@ -5,7 +5,7 @@ electron diffraction pattern). Each spot's area is proportional to a blurred C o
 with the same stroke width as "L", so seen from a distance (blurred) the letters read like "Lab".
 The O keeps a central spot. "Lab" is copied from the site logo.
 
-Usage: python make_colab_logo_simple.py SPACING OUT.png   (SPACING = lattice spacing in px, e.g. 64)
+Usage: python make_colab_logo_simple.py K OUT.png   (K = 3 gives 7 rows of dots per letter, used in the CV; K = 4 gives 9)
 Needs light.png in the working directory: the site's header logo
 (https://pub.curvenote.com/static/site/ophusgroup/8d1eebbe3d0a30d9e674a94e538df626/colab_website_light.png).
 """
@@ -13,19 +13,22 @@ import sys, numpy as np
 from PIL import Image, ImageDraw
 from scipy import ndimage
 
-hx = float(sys.argv[1]); OUT = sys.argv[2]
-hy = hx * np.sqrt(3) / 2
+K = int(sys.argv[1]); OUT = sys.argv[2]
 S = 4                                    # supersample for drawing
 src = Image.open('light.png').convert('L')
 H = src.size[1]
 cy, top, bot = 240, 58, 422              # "Lab" spans y = 58..422 in the source
 half = (bot - top) / 2                   # letter radius: C and O as tall as "Lab"
 STROKE = 64                              # stroke width of "L" in the source
-BLUR = 0.30 * hx                         # blur of the glyphs before sampling
+# Rows are spaced so the middle of the stroke lands exactly on a row at the top and bottom of
+# each letter (K rows from centre to stroke): the stroke reads as one line of large dots.
+hy = (half - STROKE / 2) / K
+hx = 2 * hy / np.sqrt(3)
+BLUR = 0.22 * hx                         # blur of the glyphs before sampling
 OPEN = 48                                # C opening, degrees either side of the right
 CENTRE = 0.8                             # relative strength of the O's centre spot
 r_cap, r_drop = 0.47 * hx, 0.075 * hx    # largest spot; smaller spots are left out
-n_c = int(round(2 * half / hx)) - 1      # C centre sits n_c spacings left of the O centre (they interlock)
+n_c = int(round(2 * half / hx))     # C centre sits n_c spacings left of the O centre
 c2 = (23 + half + hx + n_c * hx, cy)
 c1 = (c2[0] - n_c * hx, cy)
 GAP_OL = 95
@@ -43,9 +46,9 @@ centre = CENTRE * np.exp(-((xx - c2[0]) ** 2 + (yy - cy) ** 2) / (2 * (0.40 * hx
 inten = np.maximum(glyph, centre)
 
 img = Image.new('L', (W * S, H * S), 0); d = ImageDraw.Draw(img)
-for j in range(-12, 13):
+for j in range(-20, 21):
     y = cy + j * hy
-    for i in range(-40, 40):
+    for i in range(-60, 60):
         x = c2[0] + (i + 0.5 * (j % 2)) * hx
         if not (0 <= x < W and 0 <= y < H):
             continue
