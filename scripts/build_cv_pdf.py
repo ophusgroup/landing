@@ -218,8 +218,16 @@ def build(d):
 #v(-0.12em)
 #line(length: 100%, stroke: 1.4pt + accent)
 #v(0.1em)
-#grid(columns: (1fr, auto), align: (left + top, right + top),
-  text(font: sans, size: 9.6pt, fill: muted)[Associate Professor, Materials Science and Engineering \ Stanford University],
+// Three lines on each side with the same line pitch (cap height + leading), aligned on the
+// last baseline, so the left and right lines sit level.
+#grid(columns: (1fr, auto), align: (left + bottom, right + bottom),
+  [
+    #set text(font: sans, size: 9.6pt, fill: muted)
+    #set par(leading: 0.5 * 8.6pt + 0.708 * 8.6pt - 0.708 * 9.6pt)
+    Associate Professor \
+    Materials Science and Engineering \
+    Stanford University
+  ],
   [
     #set text(font: sans, size: 8.6pt, fill: muted)
     #set par(leading: 0.5em)
